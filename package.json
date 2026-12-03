@@ -1,0 +1,15 @@
+{
+  "name": "mtg-commander-wincons",
+  "version": "1.0.0",
+  "description": "A living catalog of EDH commanders, organized by how they actually win the game.",
+  "private": true,
+  "scripts": {
+    "build-data": "node scripts/build-data.js",
+    "gen-icons": "node scripts/gen-icons.js"
+  },
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "pngjs": "^7.0.0"
+  }
+}

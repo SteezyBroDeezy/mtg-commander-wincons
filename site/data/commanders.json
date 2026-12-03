@@ -1,0 +1,517 @@
+{
+  "categories": [
+    {
+      "id": "voltron",
+      "label": "Commander Damage / Voltron",
+      "blurb": "One creature, loaded with auras or equipment, hitting for 21 unblocked damage.",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "mill",
+      "label": "Mill",
+      "blurb": "Win by emptying an opponent's library instead of their life total.",
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "drain",
+      "label": "Drain / Lifeloss",
+      "blurb": "Direct life loss outside of combat, usually paired with your own lifegain.",
+      "color": "#be123c"
+    },
+    {
+      "id": "aristocrats",
+      "label": "Aristocrats / Sacrifice",
+      "blurb": "Sacrifice your own creatures for value and damage off their death triggers.",
+      "color": "#7c2d12"
+    },
+    {
+      "id": "combo",
+      "label": "Combo / Alt-Win",
+      "blurb": "Infinite combos or cards that just say \"you win the game.\"",
+      "color": "#db2777"
+    },
+    {
+      "id": "swarm",
+      "label": "Creature Swarm",
+      "blurb": "Go wide with tokens or a tribe, then swing with everything at once.",
+      "color": "#16a34a"
+    },
+    {
+      "id": "combat-damage",
+      "label": "Big Combat Damage",
+      "blurb": "A small number of large individual threats closing the game in combat.",
+      "color": "#dc2626"
+    },
+    {
+      "id": "stax",
+      "label": "Stax / Control",
+      "blurb": "Deny resources and tempo until opponents simply can't do anything.",
+      "color": "#475569"
+    },
+    {
+      "id": "spellslinger",
+      "label": "Spellslinger",
+      "blurb": "Instants and sorceries themselves trigger the damage or value.",
+      "color": "#2563eb"
+    },
+    {
+      "id": "group-slug",
+      "label": "Group Slug",
+      "blurb": "Small repeated damage to every opponent, every turn, that adds up.",
+      "color": "#ea580c"
+    },
+    {
+      "id": "resilient-threat",
+      "label": "Dodges Board Wipes",
+      "blurb": "Threats that are immune to or resilient against sweepers, so one wrath doesn't end your game.",
+      "color": "#0891b2"
+    },
+    {
+      "id": "value-engine",
+      "label": "Value Engine / Grind",
+      "blurb": "Overwhelming card and resource advantage that wins by out-grinding the table.",
+      "color": "#65a30d"
+    }
+  ],
+  "commanders": [
+    {
+      "name": "Massacre Girl",
+      "manaCost": "{3}{B}{B}",
+      "typeLine": "Legendary Creature — Human Assassin",
+      "colorIdentity": [
+        "B"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/5/9/59957c45-4672-4650-80b1-70e4a60b429e.jpg?1783909617",
+      "scryfallUrl": "https://scryfall.com/card/dsc/146/massacre-girl?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/massacre-girl",
+      "tags": [
+        "combat-damage",
+        "stax"
+      ],
+      "summary": "Enters and wipes the board with -1/-1 in a chain reaction — she's excluded from her own damage, so a wide board you can't otherwise beat just dies."
+    },
+    {
+      "name": "Massacre Girl, Known Killer",
+      "manaCost": "{2}{B}{B}",
+      "typeLine": "Legendary Creature — Human Assassin",
+      "colorIdentity": [
+        "B"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/8/e/8ef53e5e-709c-4613-a5ab-6bf12961b2e1.jpg?1783904559",
+      "scryfallUrl": "https://scryfall.com/card/ecc/79/massacre-girl-known-killer?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/massacre-girl-known-killer",
+      "tags": [
+        "aristocrats",
+        "stax"
+      ],
+      "summary": "A gentler rewrite: your creatures fight with wither instead of a one-sided wipe, and you draw cards whenever a small opposing creature dies to it."
+    },
+    {
+      "name": "Arixmethes, Slumbering Isle",
+      "manaCost": "{2}{G}{U}",
+      "typeLine": "Legendary Creature — Kraken",
+      "colorIdentity": [
+        "G",
+        "U"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/b/f/bf561379-4e5f-486a-bcdf-6e08e105316e.jpg?1783909596",
+      "scryfallUrl": "https://scryfall.com/card/dsc/211/arixmethes-slumbering-isle?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/arixmethes-slumbering-isle",
+      "tags": [
+        "resilient-threat",
+        "combat-damage"
+      ],
+      "summary": "Enters as a land with slumber counters — board wipes can't touch it. Cast spells to burn off counters, then wake up an 8/8 that keeps growing."
+    },
+    {
+      "name": "Uril, the Miststalker",
+      "manaCost": "{2}{R}{G}{W}",
+      "typeLine": "Legendary Creature — Beast",
+      "colorIdentity": [
+        "G",
+        "R",
+        "W"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/c/a/ca984fdb-aaca-4d8f-af2f-72387122607b.jpg?1783921798",
+      "scryfallUrl": "https://scryfall.com/card/2x2/290/uril-the-miststalker?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/uril-the-miststalker",
+      "tags": [
+        "voltron"
+      ],
+      "summary": "Every aura on him is +2/+2 instead of the usual bonus. Three auras and he's already swinging for 21 on his own."
+    },
+    {
+      "name": "Rafiq of the Many",
+      "manaCost": "{1}{G}{W}{U}",
+      "typeLine": "Legendary Creature — Human Knight",
+      "colorIdentity": [
+        "G",
+        "U",
+        "W"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/e/b/ebdd967d-b364-47ad-a1c2-49b155f72c5b.jpg?1783915611",
+      "scryfallUrl": "https://scryfall.com/card/cmm/352/rafiq-of-the-many?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/rafiq-of-the-many",
+      "tags": [
+        "voltron"
+      ],
+      "summary": "Grants exalted-style evasion and a double-strike-friendly buff to one attacker — classic two-card commander-damage kill."
+    },
+    {
+      "name": "Yuriko, the Tiger's Shadow",
+      "manaCost": "{1}{U}{B}",
+      "typeLine": "Legendary Creature — Human Ninja",
+      "colorIdentity": [
+        "B",
+        "U"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/f/e/fe9be3e0-076c-4703-9750-2a6b0a178bc9.jpg?1791803568",
+      "scryfallUrl": "https://scryfall.com/card/cmm/364/yuriko-the-tigers-shadow?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/yuriko-the-tigers-shadow",
+      "tags": [
+        "voltron",
+        "drain"
+      ],
+      "summary": "Ninjutsu anything in unblocked, then deal damage equal to the top card of your library's mana value directly to an opponent — commander damage and drain in one package."
+    },
+    {
+      "name": "Phenax, God of Deception",
+      "manaCost": "{3}{U}{B}",
+      "typeLine": "Legendary Enchantment Creature — God",
+      "colorIdentity": [
+        "B",
+        "U"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/8/d/8dfcb129-4665-40e4-b5cb-a79f3f40ae5c.jpg?1783939522",
+      "scryfallUrl": "https://scryfall.com/card/bng/152/phenax-god-of-deception?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/phenax-god-of-deception",
+      "tags": [
+        "mill"
+      ],
+      "summary": "Taps your whole team (even if they don't attack) to mill, then turns your biggest creature's power into a direct damage mill-kill with his second ability."
+    },
+    {
+      "name": "Bruvac the Grandiloquent",
+      "manaCost": "{2}{U}",
+      "typeLine": "Legendary Creature — Human Advisor",
+      "colorIdentity": [
+        "U"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/2/c/2ce2d73f-3f64-44db-a2bc-a8f4a37dc487.jpg?1783913340",
+      "scryfallUrl": "https://scryfall.com/card/rvr/35/bruvac-the-grandiloquent?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/bruvac-the-grandiloquent",
+      "tags": [
+        "mill"
+      ],
+      "summary": "Doubles every mill effect at the table, turning a slow mill plan into a one-turn library-empty."
+    },
+    {
+      "name": "Zevlor, Elturel Exile",
+      "manaCost": "{1}{U}{B}{R}",
+      "typeLine": "Legendary Creature — Tiefling Warrior",
+      "colorIdentity": [
+        "B",
+        "R",
+        "U"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/d/1/d1e51138-9745-465d-84dd-27605f8a2264.jpg?1783922683",
+      "scryfallUrl": "https://scryfall.com/card/clb/296/zevlor-elturel-exile?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/zevlor-elturel-exile",
+      "tags": [
+        "drain"
+      ],
+      "summary": "Life an opponent loses outside of combat drains straight to you — stacks with any sac outlet or pinger to turn small triggers into a real life-loss race."
+    },
+    {
+      "name": "Karlov of the Ghost Council",
+      "manaCost": "{W}{B}",
+      "typeLine": "Legendary Creature — Spirit Advisor",
+      "colorIdentity": [
+        "B",
+        "W"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/f/7/f7c41011-a9eb-451c-a76d-67d2dcf47c52.jpg?1783913286",
+      "scryfallUrl": "https://scryfall.com/card/rvr/193/karlov-of-the-ghost-council?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/karlov-of-the-ghost-council",
+      "tags": [
+        "drain",
+        "aristocrats"
+      ],
+      "summary": "Converts lifegain into -1/-1 counters you can distribute as direct, repeatable removal and reach."
+    },
+    {
+      "name": "Teysa Karlov",
+      "manaCost": "{2}{W}{B}",
+      "typeLine": "Legendary Creature — Human Advisor",
+      "colorIdentity": [
+        "B",
+        "W"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/c/d/cd14f1ce-7fcd-485c-b7ca-01c5b45fdc01.jpg?1783915608",
+      "scryfallUrl": "https://scryfall.com/card/cmm/359/teysa-karlov?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/teysa-karlov",
+      "tags": [
+        "aristocrats"
+      ],
+      "summary": "Every death trigger on your side happens twice, and your tokens come back as 1/1 Spirits — the aristocrats payoff engine for everything else in the deck."
+    },
+    {
+      "name": "Korvold, Fae-Cursed King",
+      "manaCost": "{2}{B}{R}{G}",
+      "typeLine": "Legendary Creature — Dragon Noble",
+      "colorIdentity": [
+        "B",
+        "G",
+        "R"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/6/0/607c1793-8e5a-4ebf-87c6-7f9c99bbd29a.jpg?1783906027",
+      "scryfallUrl": "https://scryfall.com/card/eoc/120/korvold-fae-cursed-king?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/korvold-fae-cursed-king",
+      "tags": [
+        "aristocrats",
+        "combat-damage"
+      ],
+      "summary": "Sacrifice anything for a card and a +1/+1 counter on him — he grows every turn until he's just attacking for lethal on his own."
+    },
+    {
+      "name": "Tergrid, God of Fright",
+      "manaCost": "{3}{B}{B}",
+      "typeLine": "Legendary Creature — God // Legendary Artifact",
+      "colorIdentity": [
+        "B"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/1/4/14dc88ee-bba9-4625-af0d-89f3762a0ead.jpg?1783928244",
+      "scryfallUrl": "https://scryfall.com/card/khm/112/tergrid-god-of-fright-tergrids-lantern?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/tergrid-god-of-fright",
+      "tags": [
+        "aristocrats",
+        "stax"
+      ],
+      "summary": "Whenever an opponent sacrifices or discards, you get a copy of what they lost — your own sac outlets double as a way to strip the whole table."
+    },
+    {
+      "name": "Meren of Clan Nel Toth",
+      "manaCost": "{2}{B}{G}",
+      "typeLine": "Legendary Creature — Human Shaman",
+      "colorIdentity": [
+        "B",
+        "G"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/5/0/508b1442-bf2c-4ad6-9bcf-bd894e081ab6.jpg?1783907026",
+      "scryfallUrl": "https://scryfall.com/card/tdc/297/meren-of-clan-nel-toth?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/meren-of-clan-nel-toth",
+      "tags": [
+        "aristocrats",
+        "value-engine"
+      ],
+      "summary": "Sacrifice a creature, get experience counters, return a creature from your graveyard at end step — a value loop that just keeps compounding."
+    },
+    {
+      "name": "Thassa's Oracle",
+      "manaCost": "{U}{U}",
+      "typeLine": "Creature — Merfolk Wizard",
+      "colorIdentity": [
+        "U"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/7/2/726e8b29-13e9-4138-b6a9-d2a0d8188d1c.jpg?1783931575",
+      "scryfallUrl": "https://scryfall.com/card/thb/73/thassas-oracle?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/cards/thassas-oracle",
+      "tags": [
+        "combo"
+      ],
+      "summary": "If your library is empty (or has fewer cards than your devotion to blue) when she enters or attacks, you win on the spot — the classic combo finisher."
+    },
+    {
+      "name": "Kinnan, Bonder Prodigy",
+      "manaCost": "{G}{U}",
+      "typeLine": "Legendary Creature — Human Druid",
+      "colorIdentity": [
+        "G",
+        "U"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/6/3/63cda4a0-0dff-4edb-ae67-a2b7e2971350.jpg?1783931023",
+      "scryfallUrl": "https://scryfall.com/card/iko/192/kinnan-bonder-prodigy?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/kinnan-bonder-prodigy",
+      "tags": [
+        "combo",
+        "value-engine"
+      ],
+      "summary": "Doubles mana from creatures that tap for mana and cheats big mana dorks into play — a ramp engine that routinely powers out a turn-3 or -4 combo kill."
+    },
+    {
+      "name": "Krenko, Mob Boss",
+      "manaCost": "{2}{R}{R}",
+      "typeLine": "Legendary Creature — Goblin Warrior",
+      "colorIdentity": [
+        "R"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/8/2/824b2d73-2151-4e5e-9f05-8f63e2bdcaa9.jpg?1783909065",
+      "scryfallUrl": "https://scryfall.com/card/fdn/204/krenko-mob-boss?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/krenko-mob-boss",
+      "tags": [
+        "swarm"
+      ],
+      "summary": "Tap to make a Goblin for each Goblin you control — an exponential token army that can go from zero to lethal in two attack steps."
+    },
+    {
+      "name": "Edgar Markov",
+      "manaCost": "{3}{R}{W}{B}",
+      "typeLine": "Legendary Creature — Vampire Knight",
+      "colorIdentity": [
+        "B",
+        "R",
+        "W"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/a/5/a577ba08-0aa8-45be-aa83-d5078770127c.jpg?1783908078",
+      "scryfallUrl": "https://scryfall.com/card/inr/234/edgar-markov?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/edgar-markov",
+      "tags": [
+        "swarm",
+        "combat-damage"
+      ],
+      "summary": "Every Vampire you cast makes another 1/1 Vampire, and he enters with a counter for each one already on the field — go wide and keep going wider."
+    },
+    {
+      "name": "Gishath, Sun's Avatar",
+      "manaCost": "{5}{R}{G}{W}",
+      "typeLine": "Legendary Creature — Dinosaur Avatar",
+      "colorIdentity": [
+        "G",
+        "R",
+        "W"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/b/c/bc4a65de-23b5-48f0-b8b7-94608eaced3e.jpg?1783913733",
+      "scryfallUrl": "https://scryfall.com/card/lci/229/gishath-suns-avatar?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/gishath-suns-avatar",
+      "tags": [
+        "swarm",
+        "combat-damage"
+      ],
+      "summary": "Connecting puts dinosaurs straight onto the battlefield off the top of your library, often several at once, for an immediate follow-up attack."
+    },
+    {
+      "name": "The Ur-Dragon",
+      "manaCost": "{4}{W}{U}{B}{R}{G}",
+      "typeLine": "Legendary Creature — Dragon Avatar",
+      "colorIdentity": [
+        "B",
+        "G",
+        "R",
+        "U",
+        "W"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/1/0/10d42b35-844f-4a64-9981-c6118d45e826.jpg?1783915607",
+      "scryfallUrl": "https://scryfall.com/card/cmm/361/the-ur-dragon?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/the-ur-dragon",
+      "tags": [
+        "swarm",
+        "combat-damage"
+      ],
+      "summary": "Pulls every dragon color together into one tribal swarm, with an attack trigger that mills and reanimates more dragons the bigger your board gets."
+    },
+    {
+      "name": "Derevi, Empyrial Tactician",
+      "manaCost": "{G}{W}{U}",
+      "typeLine": "Legendary Creature — Bird Wizard",
+      "colorIdentity": [
+        "G",
+        "U",
+        "W"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/3/a/3a1d0dad-18a8-489e-ac11-08f64b72fda4.jpg?1783936231",
+      "scryfallUrl": "https://scryfall.com/card/cma/176/derevi-empyrial-tactician?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/derevi-empyrial-tactician",
+      "tags": [
+        "stax",
+        "value-engine"
+      ],
+      "summary": "Untaps her on almost anything, letting her ability fire repeatedly each turn to tap down blockers, bounce threats, or draw cards — tempo and denial from one card."
+    },
+    {
+      "name": "Niv-Mizzet, Parun",
+      "manaCost": "{U}{U}{U}{R}{R}{R}",
+      "typeLine": "Legendary Creature — Dragon Wizard",
+      "colorIdentity": [
+        "R",
+        "U"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/8/6/86c5c337-d25f-4c3e-9762-09ed0c2d36d7.jpg?1783911897",
+      "scryfallUrl": "https://scryfall.com/card/otc/235/niv-mizzet-parun?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/niv-mizzet-parun",
+      "tags": [
+        "spellslinger",
+        "drain"
+      ],
+      "summary": "Draw a card off every instant or sorcery you cast, deal that much damage to an opponent off every creature that deals combat damage — a spell deck's damage output goes through him."
+    },
+    {
+      "name": "Kalamax, the Stormsire",
+      "manaCost": "{1}{G}{U}{R}",
+      "typeLine": "Legendary Creature — Elemental Dinosaur",
+      "colorIdentity": [
+        "G",
+        "R",
+        "U"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/f/9/f990cd78-2165-446f-a116-ae55d7a0f00d.jpg?1783931231",
+      "scryfallUrl": "https://scryfall.com/card/c20/9/kalamax-the-stormsire?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/kalamax-the-stormsire",
+      "tags": [
+        "spellslinger"
+      ],
+      "summary": "Copies the first instant or sorcery you cast each turn for each of his +1/+1 counters, and he grows every time a spell targets him — a snowballing spell-copy engine."
+    },
+    {
+      "name": "Purphoros, God of the Forge",
+      "manaCost": "{3}{R}",
+      "typeLine": "Legendary Enchantment Creature — God",
+      "colorIdentity": [
+        "R"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/4/7/4736a2c4-c89c-48db-a104-6303e7e2eee8.jpg?1783915646",
+      "scryfallUrl": "https://scryfall.com/card/cmm/246/purphoros-god-of-the-forge?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/purphoros-god-of-the-forge",
+      "tags": [
+        "group-slug",
+        "swarm"
+      ],
+      "summary": "Every creature you put onto the battlefield deals 2 damage to each opponent — a token-swarm deck's board wipe insurance, since the damage already happened before the sweeper resolves."
+    },
+    {
+      "name": "Atraxa, Grand Unifier",
+      "manaCost": "{3}{G}{W}{U}{B}",
+      "typeLine": "Legendary Creature — Phyrexian Angel",
+      "colorIdentity": [
+        "B",
+        "G",
+        "U",
+        "W"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/4/a/4a1f905f-1d55-4d02-9d24-e58070793d3f.jpg?1783918003",
+      "scryfallUrl": "https://scryfall.com/card/one/196/atraxa-grand-unifier?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/atraxa-grand-unifier",
+      "tags": [
+        "value-engine",
+        "combat-damage"
+      ],
+      "summary": "Enters off the back of a big-mana or reanimation plan and immediately refills your hand, board, and graveyard plan all at once — overwhelming value that closes on raw stats alone."
+    },
+    {
+      "name": "Muldrotha, the Gravetide",
+      "manaCost": "{3}{B}{G}{U}",
+      "typeLine": "Legendary Creature — Elemental Avatar",
+      "colorIdentity": [
+        "B",
+        "G",
+        "U"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/7/0/705b4d97-2f50-47f7-9053-d748f4337553.jpg?1783904538",
+      "scryfallUrl": "https://scryfall.com/card/ecc/128/muldrotha-the-gravetide?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/muldrotha-the-gravetide",
+      "tags": [
+        "value-engine"
+      ],
+      "summary": "Replay a land, a creature, an artifact, an enchantment, and a planeswalker from your graveyard every single turn — a grinding advantage engine that outlasts removal."
+    }
+  ]
+}

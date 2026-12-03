@@ -1,0 +1,74 @@
+[
+  {
+    "id": "voltron",
+    "label": "Commander Damage / Voltron",
+    "blurb": "One creature, loaded with auras or equipment, hitting for 21 unblocked damage.",
+    "color": "#f59e0b"
+  },
+  {
+    "id": "mill",
+    "label": "Mill",
+    "blurb": "Win by emptying an opponent's library instead of their life total.",
+    "color": "#8b5cf6"
+  },
+  {
+    "id": "drain",
+    "label": "Drain / Lifeloss",
+    "blurb": "Direct life loss outside of combat, usually paired with your own lifegain.",
+    "color": "#be123c"
+  },
+  {
+    "id": "aristocrats",
+    "label": "Aristocrats / Sacrifice",
+    "blurb": "Sacrifice your own creatures for value and damage off their death triggers.",
+    "color": "#7c2d12"
+  },
+  {
+    "id": "combo",
+    "label": "Combo / Alt-Win",
+    "blurb": "Infinite combos or cards that just say \"you win the game.\"",
+    "color": "#db2777"
+  },
+  {
+    "id": "swarm",
+    "label": "Creature Swarm",
+    "blurb": "Go wide with tokens or a tribe, then swing with everything at once.",
+    "color": "#16a34a"
+  },
+  {
+    "id": "combat-damage",
+    "label": "Big Combat Damage",
+    "blurb": "A small number of large individual threats closing the game in combat.",
+    "color": "#dc2626"
+  },
+  {
+    "id": "stax",
+    "label": "Stax / Control",
+    "blurb": "Deny resources and tempo until opponents simply can't do anything.",
+    "color": "#475569"
+  },
+  {
+    "id": "spellslinger",
+    "label": "Spellslinger",
+    "blurb": "Instants and sorceries themselves trigger the damage or value.",
+    "color": "#2563eb"
+  },
+  {
+    "id": "group-slug",
+    "label": "Group Slug",
+    "blurb": "Small repeated damage to every opponent, every turn, that adds up.",
+    "color": "#ea580c"
+  },
+  {
+    "id": "resilient-threat",
+    "label": "Dodges Board Wipes",
+    "blurb": "Threats that are immune to or resilient against sweepers, so one wrath doesn't end your game.",
+    "color": "#0891b2"
+  },
+  {
+    "id": "value-engine",
+    "label": "Value Engine / Grind",
+    "blurb": "Overwhelming card and resource advantage that wins by out-grinding the table.",
+    "color": "#65a30d"
+  }
+]

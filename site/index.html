@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Commander Win Cons</title>
+  <meta name="description" content="A living catalog of EDH commanders, organized by how they actually win the game.">
+  <meta name="theme-color" content="#0f0b1a">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="WinCons">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Commander Win Cons</h1>
+    <p>
+      A living catalog of EDH commanders, sorted by <strong>how they actually
+      win</strong> instead of by color or tribe. Tired of every deck being
+      "go wide, lose to one wrath"? Filter by win condition and find
+      something that wins a different way.
+    </p>
+  </header>
+
+  <main>
+    <section class="controls">
+      <input type="search" id="searchBox" placeholder="Search commander name...">
+
+      <div class="filter-row" id="categoryFilters" aria-label="Filter by win condition"></div>
+      <div class="filter-row" id="colorFilters" aria-label="Filter by color identity"></div>
+
+      <div class="controls-meta">
+        <span id="resultCount"></span>
+        <button type="button" id="clearFiltersBtn" class="text-btn">Clear filters</button>
+      </div>
+    </section>
+
+    <section id="legend" class="legend"></section>
+
+    <section id="cardGrid" class="card-grid"></section>
+
+    <p id="emptyState" class="empty-state" hidden>
+      No commanders match these filters yet — this list only grows when
+      someone adds to it. See the README for how.
+    </p>
+  </main>
+
+  <footer>
+    Card data and images from
+    <a href="https://scryfall.com" target="_blank" rel="noopener">Scryfall</a>.
+    Deck context and popularity from
+    <a href="https://edhrec.com" target="_blank" rel="noopener">EDHREC</a>.
+    This is a fan-made, unofficial reference — not affiliated with either
+    site or with Wizards of the Coast.
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

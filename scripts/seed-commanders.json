@@ -1,0 +1,133 @@
+[
+  {
+    "name": "Massacre Girl",
+    "tags": ["combat-damage", "stax"],
+    "summary": "Enters and wipes the board with -1/-1 in a chain reaction — she's excluded from her own damage, so a wide board you can't otherwise beat just dies."
+  },
+  {
+    "name": "Massacre Girl, Known Killer",
+    "tags": ["aristocrats", "stax"],
+    "summary": "A gentler rewrite: your creatures fight with wither instead of a one-sided wipe, and you draw cards whenever a small opposing creature dies to it."
+  },
+  {
+    "name": "Arixmethes, Slumbering Isle",
+    "tags": ["resilient-threat", "combat-damage"],
+    "summary": "Enters as a land with slumber counters — board wipes can't touch it. Cast spells to burn off counters, then wake up an 8/8 that keeps growing."
+  },
+  {
+    "name": "Uril, the Miststalker",
+    "tags": ["voltron"],
+    "summary": "Every aura on him is +2/+2 instead of the usual bonus. Three auras and he's already swinging for 21 on his own."
+  },
+  {
+    "name": "Rafiq of the Many",
+    "tags": ["voltron"],
+    "summary": "Grants exalted-style evasion and a double-strike-friendly buff to one attacker — classic two-card commander-damage kill."
+  },
+  {
+    "name": "Yuriko, the Tiger's Shadow",
+    "tags": ["voltron", "drain"],
+    "summary": "Ninjutsu anything in unblocked, then deal damage equal to the top card of your library's mana value directly to an opponent — commander damage and drain in one package."
+  },
+  {
+    "name": "Phenax, God of Deception",
+    "tags": ["mill"],
+    "summary": "Taps your whole team (even if they don't attack) to mill, then turns your biggest creature's power into a direct damage mill-kill with his second ability."
+  },
+  {
+    "name": "Bruvac the Grandiloquent",
+    "tags": ["mill"],
+    "summary": "Doubles every mill effect at the table, turning a slow mill plan into a one-turn library-empty."
+  },
+  {
+    "name": "Zevlor, Elturel Exile",
+    "tags": ["drain"],
+    "summary": "Life an opponent loses outside of combat drains straight to you — stacks with any sac outlet or pinger to turn small triggers into a real life-loss race."
+  },
+  {
+    "name": "Karlov of the Ghost Council",
+    "tags": ["drain", "aristocrats"],
+    "summary": "Converts lifegain into -1/-1 counters you can distribute as direct, repeatable removal and reach."
+  },
+  {
+    "name": "Teysa Karlov",
+    "tags": ["aristocrats"],
+    "summary": "Every death trigger on your side happens twice, and your tokens come back as 1/1 Spirits — the aristocrats payoff engine for everything else in the deck."
+  },
+  {
+    "name": "Korvold, Fae-Cursed King",
+    "tags": ["aristocrats", "combat-damage"],
+    "summary": "Sacrifice anything for a card and a +1/+1 counter on him — he grows every turn until he's just attacking for lethal on his own."
+  },
+  {
+    "name": "Tergrid, God of Fright",
+    "tags": ["aristocrats", "stax"],
+    "summary": "Whenever an opponent sacrifices or discards, you get a copy of what they lost — your own sac outlets double as a way to strip the whole table."
+  },
+  {
+    "name": "Meren of Clan Nel Toth",
+    "tags": ["aristocrats", "value-engine"],
+    "summary": "Sacrifice a creature, get experience counters, return a creature from your graveyard at end step — a value loop that just keeps compounding."
+  },
+  {
+    "name": "Thassa's Oracle",
+    "tags": ["combo"],
+    "summary": "If your library is empty (or has fewer cards than your devotion to blue) when she enters or attacks, you win on the spot — the classic combo finisher.",
+    "edhrecUrl": "https://edhrec.com/cards/thassas-oracle"
+  },
+  {
+    "name": "Kinnan, Bonder Prodigy",
+    "tags": ["combo", "value-engine"],
+    "summary": "Doubles mana from creatures that tap for mana and cheats big mana dorks into play — a ramp engine that routinely powers out a turn-3 or -4 combo kill."
+  },
+  {
+    "name": "Krenko, Mob Boss",
+    "tags": ["swarm"],
+    "summary": "Tap to make a Goblin for each Goblin you control — an exponential token army that can go from zero to lethal in two attack steps."
+  },
+  {
+    "name": "Edgar Markov",
+    "tags": ["swarm", "combat-damage"],
+    "summary": "Every Vampire you cast makes another 1/1 Vampire, and he enters with a counter for each one already on the field — go wide and keep going wider."
+  },
+  {
+    "name": "Gishath, Sun's Avatar",
+    "tags": ["swarm", "combat-damage"],
+    "summary": "Connecting puts dinosaurs straight onto the battlefield off the top of your library, often several at once, for an immediate follow-up attack."
+  },
+  {
+    "name": "The Ur-Dragon",
+    "tags": ["swarm", "combat-damage"],
+    "summary": "Pulls every dragon color together into one tribal swarm, with an attack trigger that mills and reanimates more dragons the bigger your board gets."
+  },
+  {
+    "name": "Derevi, Empyrial Tactician",
+    "tags": ["stax", "value-engine"],
+    "summary": "Untaps her on almost anything, letting her ability fire repeatedly each turn to tap down blockers, bounce threats, or draw cards — tempo and denial from one card."
+  },
+  {
+    "name": "Niv-Mizzet, Parun",
+    "tags": ["spellslinger", "drain"],
+    "summary": "Draw a card off every instant or sorcery you cast, deal that much damage to an opponent off every creature that deals combat damage — a spell deck's damage output goes through him."
+  },
+  {
+    "name": "Kalamax, the Stormsire",
+    "tags": ["spellslinger"],
+    "summary": "Copies the first instant or sorcery you cast each turn for each of his +1/+1 counters, and he grows every time a spell targets him — a snowballing spell-copy engine."
+  },
+  {
+    "name": "Purphoros, God of the Forge",
+    "tags": ["group-slug", "swarm"],
+    "summary": "Every creature you put onto the battlefield deals 2 damage to each opponent — a token-swarm deck's board wipe insurance, since the damage already happened before the sweeper resolves."
+  },
+  {
+    "name": "Atraxa, Grand Unifier",
+    "tags": ["value-engine", "combat-damage"],
+    "summary": "Enters off the back of a big-mana or reanimation plan and immediately refills your hand, board, and graveyard plan all at once — overwhelming value that closes on raw stats alone."
+  },
+  {
+    "name": "Muldrotha, the Gravetide",
+    "tags": ["value-engine"],
+    "summary": "Replay a land, a creature, an artifact, an enchantment, and a planeswalker from your graveyard every single turn — a grinding advantage engine that outlasts removal."
+  }
+]
