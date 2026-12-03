@@ -1,0 +1,41 @@
+name: Refresh commander data (prices, images)
+
+# Mechanical refresh only — re-runs the existing data pipeline against
+# whatever's already in scripts/seed-commanders.json (prices, images, mana
+# costs for cards already curated). It never adds, removes, or re-tags a
+# commander; that step requires actually reading the card and judging how
+# it wins, which stays a manual/session task. build-data.js already backs
+# off properly on Scryfall 429s, so this is safe to run unattended.
+on:
+  schedule:
+    - cron: '17 9 * * *' # once daily, off the hour to dodge the GitHub Actions top-of-hour pile-up
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - run: npm install
+
+      - run: node scripts/build-data.js
+
+      - name: Commit and push if data changed
+        run: |
+          if git diff --quiet -- site/data/commanders.json; then
+            echo "No price/data changes today."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add site/data/commanders.json
+          git commit -m "Daily data refresh (prices, images)"
+          git push

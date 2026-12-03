@@ -14,7 +14,8 @@ const path = require('path')
 const SEED_PATH = path.join(__dirname, 'seed-commanders.json')
 const CATEGORIES_PATH = path.join(__dirname, 'categories.json')
 const OUT_PATH = path.join(__dirname, '..', 'site', 'data', 'commanders.json')
-const REQUEST_DELAY_MS = 120
+const REQUEST_DELAY_MS = 150
+const MAX_RETRIES = 4
 
 function sleep(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms))
@@ -40,9 +41,24 @@ const SCRYFALL_HEADERS = {
   Accept: 'application/json',
 }
 
-async function fetchCard(name) {
+// Scryfall's rate-limit error explicitly says ignoring it risks a network
+// block, so a 429 here backs off and retries rather than failing fast —
+// honoring Retry-After when present, otherwise a growing backoff.
+async function fetchCard(name, attempt = 1) {
   const url = `https://api.scryfall.com/cards/named?exact=${encodeURIComponent(name)}`
   const res = await fetch(url, { headers: SCRYFALL_HEADERS })
+
+  if (res.status === 429) {
+    if (attempt > MAX_RETRIES) {
+      throw new Error(`Scryfall still rate-limiting "${name}" after ${MAX_RETRIES} retries — stopping rather than risk a block`)
+    }
+    const retryAfterS = parseInt(res.headers.get('retry-after'), 10)
+    const waitMs = Number.isFinite(retryAfterS) ? retryAfterS * 1000 : attempt * 5000
+    process.stdout.write(`rate-limited, waiting ${Math.round(waitMs / 1000)}s... `)
+    await sleep(waitMs)
+    return fetchCard(name, attempt + 1)
+  }
+
   if (!res.ok) {
     throw new Error(`Scryfall lookup failed for "${name}": HTTP ${res.status}`)
   }
@@ -91,6 +107,7 @@ async function main() {
       typeLine: card.type_line,
       colorIdentity: card.color_identity,
       image: cardImage(card),
+      priceUsd: card.prices?.usd ?? card.prices?.usd_foil ?? null,
       scryfallUrl: card.scryfall_uri,
       // A few commanders (mostly ones rarely played as the actual
       // commander, like combo pieces) live at EDHREC's /cards/ page

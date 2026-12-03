@@ -7,7 +7,7 @@
   {
     "name": "Massacre Girl, Known Killer",
     "tags": ["aristocrats", "stax"],
-    "summary": "A gentler rewrite: your creatures fight with wither instead of a one-sided wipe, and you draw cards whenever a small opposing creature dies to it."
+    "summary": "A gentler rewrite: your creatures fight with wither instead of a one-sided wipe, and you draw a card any time an opposing creature dies with its toughness already reduced below 1."
   },
   {
     "name": "Arixmethes, Slumbering Isle",
@@ -32,27 +32,27 @@
   {
     "name": "Phenax, God of Deception",
     "tags": ["mill"],
-    "summary": "Taps your whole team (even if they don't attack) to mill, then turns your biggest creature's power into a direct damage mill-kill with his second ability."
+    "summary": "Indestructible, and usually not even a creature himself — grants every creature you control a tap ability to mill an opponent equal to that creature's toughness, turning a board that never needs to attack into a mill engine."
   },
   {
     "name": "Bruvac the Grandiloquent",
     "tags": ["mill"],
-    "summary": "Doubles every mill effect at the table, turning a slow mill plan into a one-turn library-empty."
+    "summary": "Doubles every mill effect aimed at your opponents, turning a slow mill plan into a one-turn library-empty."
   },
   {
     "name": "Zevlor, Elturel Exile",
-    "tags": ["drain"],
-    "summary": "Life an opponent loses outside of combat drains straight to you — stacks with any sac outlet or pinger to turn small triggers into a real life-loss race."
+    "tags": ["spellslinger", "group-slug"],
+    "summary": "Activate him before casting a single-target removal or burn spell, and it copies onto every other opponent (or a permanent they control) too — turns any one-sided spell into a symmetrical blowout against the whole table."
   },
   {
     "name": "Karlov of the Ghost Council",
-    "tags": ["drain", "aristocrats"],
-    "summary": "Converts lifegain into -1/-1 counters you can distribute as direct, repeatable removal and reach."
+    "tags": ["voltron"],
+    "summary": "Every time you gain life, he grows by two +1/+1 counters — stockpile enough and you can strip six away to permanently exile a creature, making him both a growing beater and a repeatable removal outlet in any lifegain shell."
   },
   {
     "name": "Teysa Karlov",
     "tags": ["aristocrats"],
-    "summary": "Every death trigger on your side happens twice, and your tokens come back as 1/1 Spirits — the aristocrats payoff engine for everything else in the deck."
+    "summary": "Doubles every ability that triggers off one of your creatures dying, and gives all your creature tokens vigilance and lifelink — the signature payoff for a sacrifice deck built around death triggers."
   },
   {
     "name": "Korvold, Fae-Cursed King",
@@ -62,7 +62,7 @@
   {
     "name": "Tergrid, God of Fright",
     "tags": ["aristocrats", "stax"],
-    "summary": "Whenever an opponent sacrifices or discards, you get a copy of what they lost — your own sac outlets double as a way to strip the whole table."
+    "summary": "Whenever an opponent sacrifices a nontoken permanent or discards a permanent card, you may reanimate that exact card onto your own battlefield — pair it with any sac or discard effect you control and you're stealing resources off every edict you force."
   },
   {
     "name": "Meren of Clan Nel Toth",
@@ -78,7 +78,7 @@
   {
     "name": "Kinnan, Bonder Prodigy",
     "tags": ["combo", "value-engine"],
-    "summary": "Doubles mana from creatures that tap for mana and cheats big mana dorks into play — a ramp engine that routinely powers out a turn-3 or -4 combo kill."
+    "summary": "Doubles mana from any nonland permanent you tap for mana, and can cheat a big non-Human creature straight onto the battlefield — a ramp engine that routinely powers out a turn-3 or -4 combo kill."
   },
   {
     "name": "Krenko, Mob Boss",
@@ -98,7 +98,7 @@
   {
     "name": "The Ur-Dragon",
     "tags": ["swarm", "combat-damage"],
-    "summary": "Pulls every dragon color together into one tribal swarm, with an attack trigger that mills and reanimates more dragons the bigger your board gets."
+    "summary": "Pulls every dragon color together into one tribal swarm — whenever your Dragons attack, draw that many cards and slam a permanent straight from your hand onto the battlefield for free, refilling your hand and board in the same swing."
   },
   {
     "name": "Derevi, Empyrial Tactician",
@@ -113,7 +113,7 @@
   {
     "name": "Kalamax, the Stormsire",
     "tags": ["spellslinger"],
-    "summary": "Copies the first instant or sorcery you cast each turn for each of his +1/+1 counters, and he grows every time a spell targets him — a snowballing spell-copy engine."
+    "summary": "Copies the first instant spell you cast each turn as long as he's tapped, and grows a counter every time he copies one — a snowballing instant-based spell-copy engine (sorceries don't trigger him)."
   },
   {
     "name": "Purphoros, God of the Forge",
@@ -123,11 +123,301 @@
   {
     "name": "Atraxa, Grand Unifier",
     "tags": ["value-engine", "combat-damage"],
-    "summary": "Enters off the back of a big-mana or reanimation plan and immediately refills your hand, board, and graveyard plan all at once — overwhelming value that closes on raw stats alone."
+    "summary": "Usually cheated into play via reanimation or huge ramp, and immediately digs ten cards deep to grab one card of each type straight into your hand — an avalanche of value that closes games on raw stats alone once she's out."
   },
   {
     "name": "Muldrotha, the Gravetide",
     "tags": ["value-engine"],
     "summary": "Replay a land, a creature, an artifact, an enchantment, and a planeswalker from your graveyard every single turn — a grinding advantage engine that outlasts removal."
+  },
+  {
+    "name": "Zurgo Helmsmasher",
+    "tags": ["voltron", "combat-damage"],
+    "summary": "Must attack every turn and is indestructible while it's your turn, growing a counter every time something it damages dies — load it with equipment and it just keeps getting bigger and harder to stop."
+  },
+  {
+    "name": "Light-Paws, Emperor's Voice",
+    "tags": ["voltron"],
+    "summary": "Every aura you cast can fetch an even better one straight onto her for free — stack enough auras and she's hitting for lethal in a turn or two."
+  },
+  {
+    "name": "Xenagos, God of Revels",
+    "tags": ["combat-damage", "resilient-threat"],
+    "summary": "Indestructible, and often not even a creature until your devotion is high enough to dodge removal entirely — then doubles a creature's power and gives it haste for a single alpha-strike kill."
+  },
+  {
+    "name": "Sram, Senior Edificer",
+    "tags": ["voltron"],
+    "summary": "Turns every aura, equipment, and vehicle you cast into a card — the engine that keeps a voltron deck's hand full while one creature gets loaded up for commander damage."
+  },
+  {
+    "name": "Bruse Tarl, Boorish Herder",
+    "tags": ["voltron"],
+    "summary": "Hands out double strike and lifelink on a trigger that fires on ETB or attack — pair with a second partner commander and it's two creatures racing for commander damage while gaining huge life."
+  },
+  {
+    "name": "Reyhan, Last of the Abzan",
+    "tags": ["aristocrats", "value-engine"],
+    "summary": "When a +1/+1-countered creature of yours dies, all of those counters move to something else — a sacrifice engine that keeps compounding power instead of losing it."
+  },
+  {
+    "name": "Akiri, Line-Slinger",
+    "tags": ["voltron"],
+    "summary": "Gets bigger for every artifact you control and swings with first strike and vigilance — an equipment-matters voltron partner that's hard to race back."
+  },
+  {
+    "name": "Mirko Vosk, Mind Drinker",
+    "tags": ["mill", "voltron"],
+    "summary": "Flying and unassuming, but every point of unblocked damage forces that player to dig until four lands turn up, milling everything revealed along the way — a quiet, evasive mill clock that's easy to miss until a library's half gone."
+  },
+  {
+    "name": "The Mimeoplasm",
+    "tags": ["value-engine", "combat-damage"],
+    "summary": "Exiles two creatures from any graveyard and enters as a copy of one, buffed by the other's power — routinely hits the battlefield as an enormous, ready-to-swing threat on turn one."
+  },
+  {
+    "name": "Vito, Thorn of the Dusk Rose",
+    "tags": ["drain"],
+    "summary": "Every point of life you gain becomes a point an opponent loses — stack this with any lifegain, even incidental, and the table starts bleeding out."
+  },
+  {
+    "name": "Athreos, Shroud-Veiled",
+    "tags": ["value-engine", "resilient-threat"],
+    "summary": "Indestructible and frequently not even a creature, so board wipes and removal mostly whiff — meanwhile it steals a permanent a turn by marking it with a coin counter and reclaiming it when it dies."
+  },
+  {
+    "name": "Vilis, Broker of Blood",
+    "tags": ["value-engine", "drain"],
+    "summary": "A repeatable -1/-1 removal ability that costs life, paired with drawing a card for every point of life you lose — pay life to kill things and draw your whole deck doing it."
+  },
+  {
+    "name": "Yawgmoth, Thran Physician",
+    "tags": ["aristocrats", "combo"],
+    "summary": "Sacrifice any creature for a card and a -1/-1 counter as removal, for just 1 life — the classic sac-outlet combo piece that turns a graveyard's worth of creatures into card draw, removal, and (with the right pieces) an infinite kill."
+  },
+  {
+    "name": "Judith, the Scourge Diva",
+    "tags": ["aristocrats", "combat-damage"],
+    "summary": "Buffs the whole team and fires off a damage ping every time one of your real creatures dies — an aristocrats payoff that can finish a game off the back of your own sacrifices."
+  },
+  {
+    "name": "Grimgrin, Corpse-Born",
+    "tags": ["aristocrats", "combo"],
+    "summary": "Feed it creatures to untap, grow, and destroy a blocker on each attack — with any untap-and-return combo piece it becomes a loop that kills the table outright."
+  },
+  {
+    "name": "Prossh, Skyraider of Kher",
+    "tags": ["aristocrats", "combo"],
+    "summary": "Enters with a pile of free Kobold tokens to sacrifice, and the classic engine (with Food Chain) for a same-turn combo kill — even without the combo, it's an aristocrats payoff with a huge body."
+  },
+  {
+    "name": "Wilhelt, the Rotcleaver",
+    "tags": ["aristocrats", "swarm"],
+    "summary": "Every Zombie that dies leaves behind a disposable token, and sacrificing one draws a card — a zombie-tribal engine that turns a wide board into both bodies and cards."
+  },
+  {
+    "name": "K'rrik, Son of Yawgmoth",
+    "tags": ["combo"],
+    "summary": "Pay life instead of black mana for almost anything, growing with every black spell cast — turns your life total into a mana pool big enough to cast a whole combo turn in one go."
+  },
+  {
+    "name": "Kiki-Jiki, Mirror Breaker",
+    "tags": ["combo"],
+    "summary": "Taps to copy any nonlegendary creature you control — pair with a creature that untaps itself (like Restoration Angel or Zealous Conscripts) for one of the most famous infinite combos in Magic."
+  },
+  {
+    "name": "Breya, Etherium Shaper",
+    "tags": ["aristocrats", "combo"],
+    "summary": "A modal sacrifice outlet that can burn a player, wipe a blocker, or gain life on demand — also the classic Thopter Foundry / Sword of the Meek combo commander for an infinite-value engine."
+  },
+  {
+    "name": "Najeela, the Blade-Blossom",
+    "tags": ["combo", "swarm"],
+    "summary": "Makes a token every time a Warrior attacks, and her own ability untaps the whole team for an extra combat — with any cost reducer, that extra-combat ability goes infinite for a one-turn kill."
+  },
+  {
+    "name": "Birgi, God of Storytelling",
+    "tags": ["spellslinger", "combo"],
+    "summary": "Every spell you cast refunds a mana that doesn't disappear at end of turn — the engine behind storm-style turns where one ritual spell chains into a dozen more."
+  },
+  {
+    "name": "The Gitrog Monster",
+    "tags": ["value-engine", "combo"],
+    "summary": "Extra land drops and a card every time a land hits the graveyard — feed it fetch lands and recurring lands for a draw engine so relentless it borders on a combo on its own."
+  },
+  {
+    "name": "Ghired, Conclave Exile",
+    "tags": ["swarm"],
+    "summary": "Enters with a free 4/4, then populates (copies a token) on every attack — a go-wide engine that turns one good token into an army."
+  },
+  {
+    "name": "Adeline, Resplendent Cathar",
+    "tags": ["swarm", "combat-damage"],
+    "summary": "Her power is just your creature count, and every attack makes a new attacking token per opponent — the board gets wider and she gets bigger in the same step."
+  },
+  {
+    "name": "Trostani Discordant",
+    "tags": ["swarm"],
+    "summary": "A token anthem that also hands out two lifelink Soldiers on arrival — a classic go-wide payoff for any token-generating deck."
+  },
+  {
+    "name": "Rhys the Redeemed",
+    "tags": ["swarm", "combo"],
+    "summary": "Makes Elf tokens for mana, then can copy every token you control at once — with any token doubler this turns one creature into dozens in a single activation."
+  },
+  {
+    "name": "Jetmir, Nexus of Revels",
+    "tags": ["swarm", "combat-damage"],
+    "summary": "The wider your board gets, the more keywords your whole team picks up — vigilance, then trample, then double strike — rewarding exactly the go-wide swarm this catalog is full of."
+  },
+  {
+    "name": "Torbran, Thane of Red Fell",
+    "tags": ["group-slug", "combat-damage"],
+    "summary": "Every point of red damage to an opponent becomes two more — turns a board of small pingers and tokens into a lethal burn finisher overnight."
+  },
+  {
+    "name": "Marisi, Breaker of the Coil",
+    "tags": ["combat-damage", "stax"],
+    "summary": "Opponents can't cast anything during combat, and every hit goads their creatures into attacking someone else — an attack plan that's nearly impossible for the table to interact with or block back against."
+  },
+  {
+    "name": "Toski, Bearer of Secrets",
+    "tags": ["value-engine", "resilient-threat"],
+    "summary": "Can't be countered and is indestructible, forced to attack every turn — any combat damage from any of your creatures draws a card, turning an unkillable squirrel into a card-advantage machine."
+  },
+  {
+    "name": "Grand Arbiter Augustin IV",
+    "tags": ["stax"],
+    "summary": "Your white and blue spells get cheaper while every opponent's spell gets more expensive — a tempo tax that slows the whole table down while you keep casting on schedule."
+  },
+  {
+    "name": "Braids, Cabal Minion",
+    "tags": ["stax"],
+    "summary": "Forces every player, including you, to sacrifice a permanent each upkeep — brutal in a deck built to not care, since the rest of the table usually cares a lot more."
+  },
+  {
+    "name": "Winota, Joiner of Forces",
+    "tags": ["combo", "combat-damage"],
+    "summary": "Every attacking non-Human cheats a Human creature straight onto the battlefield, already attacking — stack a few small non-Humans and the Human half of your deck shows up for free, mid-combat."
+  },
+  {
+    "name": "Yennett, Cryptic Sovereign",
+    "tags": ["value-engine", "combat-damage"],
+    "summary": "Flying, vigilance, and menace make her hard to deal with on her own, and attacking reveals free spells off the top of your library whenever the cost is odd — value and evasive damage in the same card."
+  },
+  {
+    "name": "Zur the Enchanter",
+    "tags": ["combo", "stax"],
+    "summary": "An evasive attacker that fetches any cheap enchantment straight onto the battlefield — tutor up a stax piece, a combo enabler, or just a game-ending enchantment, the turn it connects."
+  },
+  {
+    "name": "Mizzix of the Izmagnus",
+    "tags": ["spellslinger", "combo"],
+    "summary": "Big spells earn experience counters that make every future instant and sorcery cheaper — the classic spellslinger/storm shell for casting a hand full of huge spells in one turn."
+  },
+  {
+    "name": "Melek, Izzet Paragon",
+    "tags": ["spellslinger", "value-engine"],
+    "summary": "Cast instants and sorceries straight off the top of your library, and copy every one you do — doubles the value of a spells-matter deck's entire turn."
+  },
+  {
+    "name": "Feather, the Redeemed",
+    "tags": ["spellslinger", "combo"],
+    "summary": "Any instant or sorcery that targets her comes back to your hand instead of the graveyard — loop a cheap combat trick for repeatable removal, damage, or protection all game."
+  },
+  {
+    "name": "Keranos, God of Storms",
+    "tags": ["value-engine", "resilient-threat"],
+    "summary": "Indestructible and usually not even a creature, so it mostly ignores removal — every turn it either draws a card or burns something for 3, depending on what you reveal."
+  },
+  {
+    "name": "Mogis, God of Slaughter",
+    "tags": ["group-slug", "resilient-threat"],
+    "summary": "Indestructible and rarely a creature at all, so it dodges most answers — every opponent takes 2 a turn unless they're willing to sacrifice a creature to stop it."
+  },
+  {
+    "name": "Breena, the Demagogue",
+    "tags": ["value-engine"],
+    "summary": "Rewards whoever attacks an opponent who's ahead on life with a card, and grows one of your own creatures for it — a political engine that profits off combat you didn't even start."
+  },
+  {
+    "name": "Kediss, Emberclaw Familiar",
+    "tags": ["voltron", "group-slug"],
+    "summary": "Whenever your commander connects for combat damage, every other opponent takes that same damage too — a single hit from one voltron threat turns into damage across the whole table."
+  },
+  {
+    "name": "The Scarab God",
+    "tags": ["drain", "resilient-threat"],
+    "summary": "Drains every opponent for one life per Zombie you control each turn and bounces back to your hand instead of staying dead — a recurring threat that keeps draining the table even after it dies."
+  },
+  {
+    "name": "Toralf, God of Fury",
+    "tags": ["combat-damage"],
+    "summary": "Whenever an opponent's creature or planeswalker takes more noncombat damage than it needed to die, Toralf redirects that excess to any other target — turns big single-target burn or overkill removal spent against you into free reach elsewhere."
+  },
+  {
+    "name": "Esika, God of the Tree",
+    "tags": ["value-engine", "combat-damage"],
+    "summary": "Gives every legendary creature you control vigilance and the ability to tap for any color, and her back half cheats a free creature or planeswalker into play every single upkeep — a five-color legendary-tribal ramp engine that snowballs fast."
+  },
+  {
+    "name": "Kroxa, Titan of Death's Hunger",
+    "tags": ["drain", "resilient-threat"],
+    "summary": "Escapes from the graveyard over and over instead of staying dead, discarding a card and draining 3 life every time it enters or attacks — a recurring threat that a single board wipe or removal spell can't actually answer."
+  },
+  {
+    "name": "Uro, Titan of Nature's Wrath",
+    "tags": ["value-engine", "resilient-threat"],
+    "summary": "Escapes from the graveyard repeatedly for life, a card, and an extra land every time — a value engine that keeps coming back exactly when a wipe should have ended it."
+  },
+  {
+    "name": "Chulane, Teller of Tales",
+    "tags": ["value-engine"],
+    "summary": "Every creature you cast draws a card and can drop an extra land, and he can bounce your own creatures to replay their enter-the-battlefield triggers on demand — a Bant value engine that rarely runs out of gas."
+  },
+  {
+    "name": "Yarok, the Desecrated",
+    "tags": ["value-engine", "combo"],
+    "summary": "Every enter-the-battlefield trigger on your side happens twice — doubles ramp, removal, reanimation, and token generation all at once, and is the engine behind several combo kills on its own."
+  },
+  {
+    "name": "Tatyova, Benthic Druid",
+    "tags": ["value-engine"],
+    "summary": "Every land you play draws a card and gains a life — in a ramp-heavy deck this alone can refill your hand turn after turn with no other pieces needed."
+  },
+  {
+    "name": "Sythis, Harvest's Hand",
+    "tags": ["value-engine"],
+    "summary": "Every enchantment you cast draws a card and gains a life — the classic enchantress payoff that turns a deck full of auras and sagas into a card-advantage machine."
+  },
+  {
+    "name": "Animar, Soul of Elements",
+    "tags": ["combo", "value-engine"],
+    "summary": "Grows a counter — and gets a discount — every time you cast a creature, snowballing fast enough to cast your whole hand of creatures for nearly nothing by the mid-game."
+  },
+  {
+    "name": "Grist, the Hunger Tide",
+    "tags": ["mill", "swarm"],
+    "summary": "A planeswalker that's secretly your commander (it's a creature whenever it isn't on the battlefield) — makes Insect tokens while milling itself, and its ultimate drains every opponent for each creature card sitting in your graveyard."
+  },
+  {
+    "name": "Kenrith, the Returned King",
+    "tags": ["value-engine"],
+    "summary": "Five activated abilities, one per color — haste, counters, lifegain, card draw, and reanimation, all on the same card — the ultimate toolbox commander for whatever the table needs that turn."
+  },
+  {
+    "name": "Mikaeus, the Unhallowed",
+    "tags": ["combo", "swarm"],
+    "summary": "Every non-Human creature you control gets bigger and comes back once after dying — buffs an entire go-wide board at once, and is a classic infinite-combo piece with any creature that can sacrifice itself for value (Triskelion, Walking Ballista)."
+  },
+  {
+    "name": "Child of Alara",
+    "tags": ["aristocrats", "stax"],
+    "summary": "When it dies, it destroys every nonland permanent on the battlefield — a board wipe you trigger on your own schedule, devastating in a sacrifice deck built to not mind an empty board."
+  },
+  {
+    "name": "Marneus Calgar",
+    "tags": ["swarm", "combat-damage"],
+    "summary": "Double strike on a big body, and every token that enters under your control draws a card — attacks for absurd damage on its own while a wide board of tokens keeps refilling your hand."
   }
 ]

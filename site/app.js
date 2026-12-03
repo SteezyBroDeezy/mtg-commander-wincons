@@ -121,10 +121,22 @@ function commanderCard(commander) {
   h3.textContent = commander.name
   body.appendChild(h3)
 
-  const mana = document.createElement('div')
+  const manaRow = document.createElement('div')
+  manaRow.className = 'mana-row'
+
+  const mana = document.createElement('span')
   mana.className = 'mana-cost'
   mana.textContent = commander.manaCost || ''
-  body.appendChild(mana)
+  manaRow.appendChild(mana)
+
+  if (commander.priceUsd != null) {
+    const price = document.createElement('span')
+    price.className = 'price-badge'
+    price.textContent = `$${Number(commander.priceUsd).toFixed(2)}`
+    manaRow.appendChild(price)
+  }
+
+  body.appendChild(manaRow)
 
   const tagRow = document.createElement('div')
   tagRow.className = 'tag-row'
