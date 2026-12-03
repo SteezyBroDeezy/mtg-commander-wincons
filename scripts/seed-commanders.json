@@ -419,5 +419,340 @@
     "name": "Marneus Calgar",
     "tags": ["swarm", "combat-damage"],
     "summary": "Double strike on a big body, and every token that enters under your control draws a card — attacks for absurd damage on its own while a wide board of tokens keeps refilling your hand."
+  },
+  {
+    "name": "Halvar, God of Battle",
+    "tags": ["voltron"],
+    "summary": "Every aura or equipment creature gets double strike, and each combat you can yank any attached aura or equipment onto a different creature — including back onto a freshly recast Halvar, since his own back half is an Equipment that returns him to hand when he dies."
+  },
+  {
+    "name": "Danitha Capashen, Paragon",
+    "tags": ["voltron"],
+    "summary": "Already a strong aura/equipment carrier on her own (first strike, vigilance, lifelink), and makes every aura or equipment you cast a mana cheaper — the engine that lets a voltron deck load up faster."
+  },
+  {
+    "name": "Kemba, Kha Regent",
+    "tags": ["voltron", "swarm"],
+    "summary": "Spawns a 2/2 Cat every upkeep for each Equipment attached to her — stack a few cheap equipment and she turns a voltron shell into a growing army too."
+  },
+  {
+    "name": "Ardenn, Intrepid Archaeologist",
+    "tags": ["voltron"],
+    "summary": "Can move every aura and equipment you control onto a new target each combat — the ultimate voltron enabler, letting a loaded-up creature's gear jump to whoever's attacking, or dodge removal by moving gear off a dying creature first."
+  },
+  {
+    "name": "Nahiri, the Lithomancer",
+    "tags": ["voltron"],
+    "summary": "A planeswalker commander built entirely around equipment — makes tokens to carry it, cheats it onto the battlefield for free, and her ultimate forges an indestructible +5/+5 double-strike Equipment that attaches for nothing."
+  },
+  {
+    "name": "Greven, Predator Captain",
+    "tags": ["combat-damage", "aristocrats"],
+    "summary": "Grows by however much life you've lost this turn, and sacrificing a creature on attack both feeds his size (via the life lost) and refills your hand — self-inflicted life loss becomes a giant attacker and a card-draw engine at once."
+  },
+  {
+    "name": "Tiana, Ship's Caretaker",
+    "tags": ["voltron"],
+    "summary": "Whenever one of your auras or equipment would die with its host creature, it bounces back to your hand instead — lets a voltron deck recover its gear after a board wipe or removal spell instead of losing it for good."
+  },
+  {
+    "name": "Kari Zev, Skyship Raider",
+    "tags": ["voltron", "combat-damage"],
+    "summary": "Evasive on her own (first strike, menace) and brings a free attacking 2/1 along for the ride every combat — a resilient, repeatable source of extra damage that doesn't cost a card."
+  },
+  {
+    "name": "Zellix, Sanity Flayer",
+    "tags": ["mill", "swarm"],
+    "summary": "Makes a 1/1 Horror every time any player mills creature cards — including yourself — while chipping away at an opponent's library on his own, turning a mill plan into a token army on the side."
+  },
+  {
+    "name": "Geralf, Visionary Stitcher",
+    "tags": ["aristocrats", "swarm"],
+    "summary": "Every Zombie you control flies, and he turns any nontoken creature into a disposable sacrifice for a flying Zombie token sized off its toughness — converts a graveyard-bound creature into an evasive attacker."
+  },
+  {
+    "name": "Sidisi, Brood Tyrant",
+    "tags": ["mill", "swarm"],
+    "summary": "Mills herself (and you) for three every time she enters or attacks, and every creature card that lands in your graveyard from self-mill spins off a 2/2 Zombie — a mill plan that builds an army as a side effect."
+  },
+  {
+    "name": "Sheoldred, the Apocalypse",
+    "tags": ["drain"],
+    "summary": "Punishes every card any opponent draws with 2 life lost while rewarding your own draws with 2 life gained — a one-sided tax that turns a normal game plan into a slow drain against the whole table."
+  },
+  {
+    "name": "Vona, Butcher of Magan",
+    "tags": ["value-engine"],
+    "summary": "Vigilance and lifelink let her keep attacking safely while refueling the life she spends — pay 7 life once per turn to destroy any nonland permanent, turning combat damage into repeatable removal."
+  },
+  {
+    "name": "Elenda, the Dusk Rose",
+    "tags": ["voltron", "aristocrats"],
+    "summary": "Grows by a counter every time any creature anywhere dies — yours, opponents', doesn't matter — and when she finally dies, explodes into that many lifelink Vampire tokens, turning a huge voltron threat into an instant army the moment she's answered."
+  },
+  {
+    "name": "Ayara, First of Locthwain",
+    "tags": ["drain", "aristocrats"],
+    "summary": "Every black creature that enters drains an opponent for 1 — including a wide black token or aristocrats shell — and she can sacrifice any black creature on demand to draw a card, doubling as a sac outlet."
+  },
+  {
+    "name": "Oloro, Ageless Ascetic",
+    "tags": ["drain", "value-engine"],
+    "summary": "A steady 2 (sometimes 4) life every upkeep on its own, and every point of lifegain can be converted into a card draw plus 1 life drained from an opponent — a slow, inevitable value-and-drain engine."
+  },
+  {
+    "name": "Savra, Queen of the Golgari",
+    "tags": ["aristocrats", "stax"],
+    "summary": "Turns your own sacrifices into a one-sided edict — sac a black creature and pay 2 life to force every other player to sacrifice one of their own, while sacrificing green creatures just nets you life back."
+  },
+  {
+    "name": "Yahenni, Undying Partisan",
+    "tags": ["aristocrats", "combat-damage"],
+    "summary": "Grows a counter every time any opponent's creature dies, from your removal, combat, or board wipes, and can sacrifice a creature to dodge removal with indestructible — a resilient beater that gets bigger the more the table trades creatures."
+  },
+  {
+    "name": "Isshin, Two Heavens as One",
+    "tags": ["combat-damage", "value-engine"],
+    "summary": "Doubles any ability that triggers off one of your creatures attacking — stack enough attack-trigger payoffs (tokens, draw, damage, whatever) and every combat does twice the work."
+  },
+  {
+    "name": "Olivia, Crimson Bride",
+    "tags": ["combo", "combat-damage"],
+    "summary": "Every attack reanimates a creature straight from your graveyard, already attacking — repeatable, free reanimation that can bring back your biggest bomb (or a combo piece) turn after turn, as long as a legendary Vampire stays on the battlefield."
+  },
+  {
+    "name": "Rankle, Master of Pranks",
+    "tags": ["aristocrats", "drain"],
+    "summary": "A modal attack trigger that can force everyone to discard, lose life and draw, or sacrifice a creature — all at once if you want. It's symmetrical, but you're choosing the timing and benefit from the draw-and-drain mode same as everyone else."
+  },
+  {
+    "name": "Urza, Lord High Artificer",
+    "tags": ["combo", "value-engine"],
+    "summary": "A huge, scaling Construct token on ETB, a mana engine out of every artifact you control, and a repeatable (if swingy) free-spell ability — the backbone of some of the fastest artifact-combo decks in the format."
+  },
+  {
+    "name": "Kess, Dissident Mage",
+    "tags": ["spellslinger", "value-engine"],
+    "summary": "Recast one instant or sorcery from your graveyard every single turn — effectively doubles your best removal, draw, or finisher spell every turn for the rest of the game."
+  },
+  {
+    "name": "Godo, Bandit Warlord",
+    "tags": ["voltron", "combo"],
+    "summary": "Tutors any Equipment straight onto the battlefield when he enters, and his first attack each turn grants an extra combat phase — classically paired with Helm of Kaldra to assemble a lethal indestructible attacker out of nowhere."
+  },
+  {
+    "name": "Sidisi, Undead Vizier",
+    "tags": ["combo", "aristocrats"],
+    "summary": "Sacrifice a creature when she enters to tutor literally any card in your deck straight to hand — a combo piece, a board wipe, a wincon, whatever the game needs."
+  },
+  {
+    "name": "Karador, Ghost Chieftain",
+    "tags": ["value-engine", "combo"],
+    "summary": "Gets cheaper the more creatures are in your graveyard, and lets you recast a creature from there every turn — the centerpiece of graveyard/reanimator shells that just keep replaying their best threats."
+  },
+  {
+    "name": "Emiel the Blessed",
+    "tags": ["combo", "value-engine"],
+    "summary": "A cheap, repeatable blink effect on any other creature you control — pairs with any strong enter-the-battlefield trigger for a value or combo loop, since nothing stops you from blinking the same creature every turn you have the mana."
+  },
+  {
+    "name": "Prime Speaker Vannifar",
+    "tags": ["combo", "value-engine"],
+    "summary": "Sacrifice any creature to fetch one that costs exactly one more, straight onto the battlefield — chain small creatures into bigger and bigger ones until you've assembled a full combo or a bomb finisher."
+  },
+  {
+    "name": "The First Sliver",
+    "tags": ["combo", "swarm"],
+    "summary": "Cascades on cast, and every other Sliver spell you cast does too — a five-color Sliver tribal deck turns into a chain of free spells cascading into more slivers."
+  },
+  {
+    "name": "Ghave, Guru of Spores",
+    "tags": ["swarm", "aristocrats"],
+    "summary": "A two-way engine: strip counters off creatures to flood the board with Saprolings, or sacrifice creatures to pile counters onto something else — an iconic, flexible swarm-and-sacrifice combo piece."
+  },
+  {
+    "name": "Slimefoot, the Stowaway",
+    "tags": ["group-slug", "swarm"],
+    "summary": "Every Saproling that dies pings each opponent for 1 and gains you 1 life — pair with any token-sacrifice engine and a wide Saproling board turns into a slow, grinding win."
+  },
+  {
+    "name": "Katilda, Dawnhart Prime",
+    "tags": ["swarm"],
+    "summary": "Turns every Human you control into a mana source, then lets you dump that mana into a one-sided +1/+1 counter sweep across your whole board — a Human-tribal deck's ramp and payoff in one card."
+  },
+  {
+    "name": "Ravos, Soultender",
+    "tags": ["value-engine", "swarm"],
+    "summary": "A steady +1/+1 anthem for the whole team, plus a free creature back from the graveyard to your hand every upkeep — a recursion engine that also makes your board hit harder."
+  },
+  {
+    "name": "Kathril, Aspect Warper",
+    "tags": ["value-engine", "combat-damage"],
+    "summary": "Checks your graveyard for ten different keyword abilities and, for every one present, hands a matching counter to any creature you control (himself included) — a graveyard-fueled keyword-soup engine that can make an ordinary creature nearly unkillable and evasive at once."
+  },
+  {
+    "name": "Myrel, Shield of Argive",
+    "tags": ["stax", "swarm"],
+    "summary": "Locks opponents out of instant-speed interaction entirely on your turn, and every attack doubles your Soldier count — an unstoppable, ever-widening army your opponents can't answer until it's too late."
+  },
+  {
+    "name": "Adrix and Nev, Twincasters",
+    "tags": ["swarm"],
+    "summary": "Doubles every token you would create, protected behind a ward tax that makes her hard to remove — the signature token-doubler for any go-wide strategy."
+  },
+  {
+    "name": "Sliver Overlord",
+    "tags": ["swarm", "value-engine"],
+    "summary": "Tutors any Sliver to your hand on demand, or permanently steals an opponent's Sliver for the same cost — a five-color Sliver-tribal deck's toolbox and a way to turn the table's own slivers against them."
+  },
+  {
+    "name": "Skullbriar, the Walking Grave",
+    "tags": ["voltron", "resilient-threat"],
+    "summary": "Grows a permanent +1/+1 counter every time he connects, and those counters survive him dying, being exiled, or anything short of returning to your hand or library — reanimate or recur him and he comes back exactly as big as he left."
+  },
+  {
+    "name": "Etali, Primal Storm",
+    "tags": ["combo", "value-engine"],
+    "summary": "Every attack exiles the top card of every player's library and lets you cast any of them for free — a single connection can net a hand's worth of free spells, sometimes including someone else's bomb."
+  },
+  {
+    "name": "Vorinclex, Monstrous Raider",
+    "tags": ["value-engine", "combat-damage"],
+    "summary": "Doubles every counter you put on anything and halves every counter your opponents try to put down — a huge trampling body on top of a one-sided counters engine for +1/+1, loyalty, experience, poison, anything that uses a counter."
+  },
+  {
+    "name": "Rograkh, Son of Rohgahh",
+    "tags": ["voltron"],
+    "summary": "Free to cast and already evasive (first strike, menace, trample) — his whole purpose is being a 0-cost partner that a voltron deck can get into play turn one and immediately start loading up with equipment or auras."
+  },
+  {
+    "name": "Kaalia of the Vast",
+    "tags": ["combat-damage", "combo"],
+    "summary": "Every unblocked attack cheats a free Angel, Demon, or Dragon straight from your hand onto the battlefield, already attacking — some of the biggest, nastiest threats in the format showing up for free, every single combat."
+  },
+  {
+    "name": "Gargos, Vicious Watcher",
+    "tags": ["combat-damage", "value-engine"],
+    "summary": "Punishes anyone who targets your creatures with a spell by making Gargos fight one of their creatures for free — and makes every Hydra spell in the deck four mana cheaper, turning this into both a removal engine and a Hydra ramp piece."
+  },
+  {
+    "name": "Wulfgar of Icewind Dale",
+    "tags": ["combat-damage", "swarm"],
+    "summary": "Grows with every opponent he attacks and doubles any ability that triggers off your creatures attacking — built for attacking the whole table at once in multiplayer, not just one opponent."
+  },
+  {
+    "name": "Vorinclex, Voice of Hunger",
+    "tags": ["stax", "value-engine"],
+    "summary": "Doubles every land's mana for you while locking an opponent's tapped land down for an extra turn each time they use it — brutal, one-sided mana stax that ramps you while starving the table."
+  },
+  {
+    "name": "Narset, Parter of Veils",
+    "tags": ["stax", "value-engine"],
+    "summary": "Locks every opponent to a single card draw per turn no matter how many extra-draw effects they have, while digging four cards deep of her own for a spell each activation — denial and card advantage from the same planeswalker."
+  },
+  {
+    "name": "Kambal, Consul of Allocation",
+    "tags": ["drain", "stax"],
+    "summary": "Every noncreature spell an opponent casts costs them 2 life straight to you — a passive drain tax that punishes removal, counterspells, and card draw alike, all game long."
+  },
+  {
+    "name": "Thrasios, Triton Hero",
+    "tags": ["value-engine", "combo"],
+    "summary": "A repeatable, scalable card-advantage or ramp engine for just 4 generic mana — a staple partner commander in decks that want to keep digging toward their combo every single turn."
+  },
+  {
+    "name": "Jhoira, Weatherlight Captain",
+    "tags": ["value-engine"],
+    "summary": "Draws a card every time you cast an artifact, a legendary spell, or a Saga — practically every relevant spell in an artifacts-and-legends shell refills your hand on cast."
+  },
+  {
+    "name": "Galazeth Prismari",
+    "tags": ["spellslinger", "value-engine"],
+    "summary": "Turns every artifact you control into mana that can only fuel instants and sorceries — an artifact-heavy deck suddenly has all the mana it needs to chain spell after spell."
+  },
+  {
+    "name": "Rielle, the Everwise",
+    "tags": ["spellslinger", "combat-damage"],
+    "summary": "Grows with every instant and sorcery that ends up in your graveyard, and the first time you discard cards each turn, you draw that many back — spellslinger graveyard count doubles as both her size and a built-in card-filtering engine."
+  },
+  {
+    "name": "Krark, the Thumbless",
+    "tags": ["spellslinger", "combo"],
+    "summary": "Every instant or sorcery you cast is a coin flip: lose, and you get the card back to recast; win, and you get a free copy — a high-variance spellslinger engine that's either a repeating spell or a free one."
+  },
+  {
+    "name": "Heartless Hidetsugu",
+    "tags": ["group-slug", "combo"],
+    "summary": "Taps to blast every player at the table, including you, for half their current life total — devastating in a deck built with enough lifegain or damage prevention to shrug off hitting yourself too."
+  },
+  {
+    "name": "Hogaak, Arisen Necropolis",
+    "tags": ["resilient-threat", "swarm"],
+    "summary": "Free to cast using convoke and delve instead of mana, and can be recast straight from the graveyard — a huge trampling threat that a board wipe barely slows down since it just comes right back for (almost) nothing."
+  },
+  {
+    "name": "Shalai, Voice of Plenty",
+    "tags": ["resilient-threat"],
+    "summary": "Gives you, your planeswalkers, and every other creature you control hexproof — shuts down targeted removal and burn aimed at your whole board (though a true board wipe that doesn't target still gets through)."
+  },
+  {
+    "name": "Sisay, Weatherlight Captain",
+    "tags": ["value-engine", "combo"],
+    "summary": "Grows with every color among your other legendary permanents, then taps that size to tutor any legendary permanent cheaper than her straight onto the battlefield — a five-color legendary-tribal toolbox that assembles itself."
+  },
+  {
+    "name": "Golos, Tireless Pilgrim",
+    "tags": ["value-engine"],
+    "summary": "Fetches any land straight onto the battlefield when he enters, and can later crack open the top three cards of your library to cast for free — ramp and card advantage on the same card."
+  },
+  {
+    "name": "Lathril, Blade of the Elves",
+    "tags": ["swarm", "drain"],
+    "summary": "Every point of combat damage she deals creates that many Elf tokens, snowballing a go-wide elf board fast — and once you've got ten untapped Elves, tapping them all drains every opponent for 10 and gains you 10, often as the literal final blow."
+  },
+  {
+    "name": "Emry, Lurker of the Loch",
+    "tags": ["combo", "value-engine"],
+    "summary": "Mills herself into the graveyard on ETB, then lets you recast any artifact from there every turn — an artifact-combo deck's recursion engine, replaying its best pieces turn after turn."
+  },
+  {
+    "name": "Magda, Brazen Outlaw",
+    "tags": ["value-engine", "swarm"],
+    "summary": "Every Dwarf that taps makes a Treasure, and five of those Treasures can be cashed in to tutor any artifact or Dragon straight onto the battlefield — a Dwarf-tribal deck's ramp into its biggest payoff."
+  },
+  {
+    "name": "Gonti, Lord of Luxury",
+    "tags": ["value-engine"],
+    "summary": "Steals a card out of an opponent's library the moment he enters, letting you cast it for as long as it stays exiled — free card advantage, sometimes literally stealing their best card."
+  },
+  {
+    "name": "Lord Windgrace",
+    "tags": ["value-engine", "stax"],
+    "summary": "Filters your hand every turn (extra if you hit a land), can return your best lands straight from the graveyard, and his ultimate wipes six of the table's permanents while leaving you a half-dozen tokens to show for it."
+  },
+  {
+    "name": "Tymna the Weaver",
+    "tags": ["value-engine", "combat-damage"],
+    "summary": "A classic card-draw engine: every opponent your creatures hit in combat this turn can be paid for in life after combat to draw that many cards — the more of the table you attack, the more you refill your hand."
+  },
+  {
+    "name": "Marchesa, the Black Rose",
+    "tags": ["aristocrats", "combo"],
+    "summary": "Gives your whole team dethrone (growing whenever they attack whoever's ahead on life), and any creature with a +1/+1 counter that dies comes right back onto the battlefield under your control — turns combat damage and sacrifice both into a recursion loop."
+  },
+  {
+    "name": "Lord Xander, the Collector",
+    "tags": ["mill", "stax"],
+    "summary": "A one-card resource-denial machine: forces a discard of half an opponent's hand when he enters, mills half a defender's library on attack, and forces a sacrifice of half their nonland permanents when he finally dies."
+  },
+  {
+    "name": "Kardur, Doomscourge",
+    "tags": ["group-slug", "drain"],
+    "summary": "Forces every opponent's creatures to attack someone other than you for a turn, then drains 1 life off each opponent for every attacking creature that dies in the resulting chaos — turns the whole table's combat step into your own personal drain engine."
+  },
+  {
+    "name": "Gix, Yawgmoth Praetor",
+    "tags": ["value-engine"],
+    "summary": "Lets any creature that connects with one of your opponents pay a life to draw a card — including other players' attacks in a multiplayer game — while a separate ability lets you discard cards to crack open and freely cast a chunk of an opponent's own library."
   }
 ]
