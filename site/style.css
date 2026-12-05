@@ -23,6 +23,38 @@ body {
   padding: env(safe-area-inset-top, 1.25rem) 1rem env(safe-area-inset-bottom, 2rem);
 }
 
+.apps-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  max-width: 900px;
+  margin: 0 auto 1rem;
+  padding: 0.5rem 0.25rem;
+  overflow-x: auto;
+  white-space: nowrap;
+  font-size: 0.82rem;
+  border-bottom: 1px solid var(--panel-border);
+}
+
+.apps-bar-label {
+  color: var(--text-dim);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  flex-shrink: 0;
+}
+
+.apps-bar a {
+  color: var(--text-dim);
+  text-decoration: none;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+.apps-bar a:hover {
+  color: var(--accent);
+}
+
 header {
   max-width: 900px;
   margin: 0 auto 1.5rem;
