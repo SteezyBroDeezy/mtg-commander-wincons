@@ -3,7 +3,7 @@
 // clients pick up the new version instead of serving the stale cache
 // forever — this matters more here than most PWAs since the whole point
 // is a catalog you keep adding commanders to.
-const CACHE_NAME = 'cwc-v5'
+const CACHE_NAME = 'cwc-v6'
 const SHELL_FILES = [
   './',
   './index.html',
