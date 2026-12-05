@@ -2819,5 +2819,205 @@
     "name": "Greensleeves, Maro-Sorcerer",
     "tags": ["value-engine", "swarm"],
     "summary": "Scales directly with your land count and makes a free 3/3 Badger every time you play an extra land — a ramp-heavy deck's land count turns into both an enormous attacker and a growing army on the side."
+  },
+  {
+    "name": "Lurrus of the Dream-Den",
+    "tags": ["value-engine", "resilient-threat"],
+    "summary": "Usually sitting as a guaranteed-access companion rather than in your deck, and once a turn lets you recast any cheap permanent spell straight from your graveyard — a low-curve deck gets a steady trickle of recursion on its best small threats."
+  },
+  {
+    "name": "Appa, Steadfast Guardian",
+    "tags": ["resilient-threat", "value-engine"],
+    "summary": "Can pull any number of your own permanents out of a board wipe's way, letting you recast them later for just two mana, and every spell you cast from that exile makes a free Ally token — protection and value from the same ability."
+  },
+  {
+    "name": "Black Waltz No. 3",
+    "tags": ["group-slug"],
+    "summary": "Every noncreature spell you cast blasts every opponent for 2 — a spells-heavy deck's normal removal and card draw doubles as a steady clock on the whole table."
+  },
+  {
+    "name": "Celestine, the Living Saint",
+    "tags": ["combo", "value-engine"],
+    "summary": "Every end step, reanimate a creature costing up to however much life you gained that turn — stack enough lifegain and she can bring back your biggest bomb for free, every single turn."
+  },
+  {
+    "name": "Toph, Earthbending Master",
+    "tags": ["combat-damage", "swarm"],
+    "summary": "Every extra land drop earns an experience counter, and attacking turns that many of your own lands into hasty, growing creatures — a ramp-heavy deck's mana base doubles as a growing attacking army."
+  },
+  {
+    "name": "Kykar, Wind's Fury",
+    "tags": ["spellslinger", "swarm"],
+    "summary": "Every noncreature spell you cast leaves behind a flying Spirit token, and those Spirits can be sacrificed for red mana whenever you need it — a spellslinger deck quietly builds an evasive army and a mana reserve at the same time."
+  },
+  {
+    "name": "Ratadrabik of Urborg",
+    "tags": ["swarm", "resilient-threat"],
+    "summary": "Any legendary creature of yours that dies leaves behind a nonlegendary Zombie copy of itself — a legendary-tribal deck's best threats keep coming back as zombies even after they're answered."
+  },
+  {
+    "name": "Prime Speaker Zegana",
+    "tags": ["value-engine"],
+    "summary": "Enters sized to your biggest other creature and immediately draws that many cards — in a deck with even one large creature already out, she's an instant card-advantage bomb."
+  },
+  {
+    "name": "Kilo, Apogee Mind",
+    "tags": ["value-engine", "combo"],
+    "summary": "Every time he taps — attacking, crewing, anything — proliferate fires, snowballing every counter at the table (yours especially) a little further every single turn."
+  },
+  {
+    "name": "Gisa, Glorious Resurrector",
+    "tags": ["aristocrats", "stax"],
+    "summary": "Every creature that would die under an opponent's control gets exiled under hers instead, and every upkeep she brings them all back under your control at once — a passive engine that slowly turns the whole table's removal and combat losses into your own disposable army."
+  },
+  {
+    "name": "Carmen, Cruel Skymarcher",
+    "tags": ["voltron", "combo"],
+    "summary": "Grows a counter and gains you a life any time any player sacrifices anything, and every attack can reanimate a permanent costing up to her current power straight from your graveyard — the bigger she gets off the table's sacrifices, the bigger a threat she can bring back."
+  },
+  {
+    "name": "Oswald Fiddlebender",
+    "tags": ["value-engine", "combo"],
+    "summary": "Sacrifice any artifact to fetch one that costs exactly one more, straight onto the battlefield — chain cheap artifacts into bigger and bigger ones until you've assembled your whole combo or your best bomb."
+  },
+  {
+    "name": "Kuja, Genome Sorcerer",
+    "tags": ["swarm", "group-slug"],
+    "summary": "Makes a free pinging Wizard token every end step, and once you've got four or more Wizards, he transforms into a threat that doubles every point of damage your Wizards deal — a wizard-tribal swarm turns into a burn engine overnight."
+  },
+  {
+    "name": "Spectacular Spider-Man",
+    "tags": ["resilient-threat"],
+    "summary": "A flexible flash blocker that can fly when needed, and can be sacrificed at any time to give your whole team hexproof and indestructible for a turn — the ultimate answer to an incoming board wipe or alpha strike."
+  },
+  {
+    "name": "Sovereign Okinec Ahau",
+    "tags": ["voltron", "swarm"],
+    "summary": "Every attack brings every smaller creature you control up to her own power with +1/+1 counters — a single big attacker levels up your entire team to match her, permanently."
+  },
+  {
+    "name": "The Goose Mother",
+    "tags": ["value-engine", "swarm"],
+    "summary": "Enters loaded with counters and a pile of Food tokens to match, and every attack lets you cash in a Food for a card — a big one-shot body that keeps paying off turn after turn as long as the Food holds out."
+  },
+  {
+    "name": "Farmer Cotton",
+    "tags": ["swarm", "value-engine"],
+    "summary": "Enters and immediately floods the board with matching Halfling tokens and Food tokens — instant width for a go-wide deck, plus a stockpile of lifegain or sacrifice fodder to go with it."
+  },
+  {
+    "name": "Toph, the Blind Bandit",
+    "tags": ["combat-damage"],
+    "summary": "Immediately turns one of your own lands into a growing creature when she enters, and her own power scales with however many +1/+1 counters are sitting on your animated lands — a land-matters deck's mana base becomes part of its combat plan."
+  },
+  {
+    "name": "Inspiring Leader",
+    "tags": ["swarm"],
+    "summary": "A Background that turns your commander into a permanent +2/+2 anthem for every token you control — pairs with any token-generating commander to make a go-wide army hit dramatically harder."
+  },
+  {
+    "name": "Trostani, Selesnya's Voice",
+    "tags": ["value-engine", "swarm"],
+    "summary": "Every other creature that enters gains you life equal to its toughness, and a repeatable activated ability lets you copy any token you control — a go-wide deck both sustains itself on lifegain and doubles its best token on demand."
+  },
+  {
+    "name": "Otharri, Suns' Glory",
+    "tags": ["swarm", "resilient-threat"],
+    "summary": "Every attack grows an experience counter and creates that many tapped, attacking Rebel tokens — a snowballing army that gets wider every single combat, and can even bring herself back from the graveyard by tapping one of those Rebels."
+  },
+  {
+    "name": "Ink-Eyes, Servant of Oni",
+    "tags": ["voltron", "combo"],
+    "summary": "Ninjutsu swaps her in for an unblocked attacker, and every connection lets you steal a creature straight out of that player's own graveyard onto your battlefield — repeatable reanimation that specifically targets whoever she's hitting."
+  },
+  {
+    "name": "Rivaz of the Claw",
+    "tags": ["swarm", "value-engine"],
+    "summary": "Taps for mana that only fuels Dragon spells, and once a turn lets you recast a Dragon straight from your graveyard — a dragon-tribal deck's ramp and recursion engine in one, though anything recast this way is gone for good if it dies again."
+  },
+  {
+    "name": "The Warring Triad",
+    "tags": ["resilient-threat", "mill"],
+    "summary": "Isn't even a creature until your graveyard hits eight cards, dodging removal early on, and its own ability mills a card to generate mana for any player — a self-mill deck both protects and fuels this huge flying, trampling threat."
+  },
+  {
+    "name": "Arcanis the Omnipotent",
+    "tags": ["value-engine", "resilient-threat"],
+    "summary": "Taps for three cards at a time, and can bounce himself back to your hand whenever he's about to be answered — a classic, simple card-advantage engine that's hard to permanently deal with."
+  },
+  {
+    "name": "Hermes, Overseer of Elpis",
+    "tags": ["spellslinger", "swarm"],
+    "summary": "Every noncreature spell you cast leaves behind a flying, vigilant Bird token, and attacking with your Birds scries you two deeper — a spellslinger deck builds an evasive army and filters its draws at the same time."
+  },
+  {
+    "name": "Jolrael, Mwonvuli Recluse",
+    "tags": ["value-engine", "combo"],
+    "summary": "Your second card draw each turn makes a 2/2 Cat token, and a big activated ability can turn your whole team into X/X creatures sized by your hand — a heavy-draw deck can convert a stacked hand into a lethal alpha strike."
+  },
+  {
+    "name": "Esika's Chariot",
+    "tags": ["swarm"],
+    "summary": "Enters with two 2/2 Cat tokens already in tow, then copies any token you control every time it attacks — a go-wide token deck's board doubles itself turn after turn."
+  },
+  {
+    "name": "Oviya, Automech Artisan",
+    "tags": ["combat-damage", "value-engine"],
+    "summary": "Gives every creature attacking an opponent trample, and a cheap repeatable ability cheats a creature or Vehicle from your hand straight onto the battlefield — artifacts come in pre-buffed with two extra counters."
+  },
+  {
+    "name": "Tyvar, the Pummeler",
+    "tags": ["combat-damage", "resilient-threat"],
+    "summary": "Tap any other creature to make himself indestructible for the turn, and a bigger activation pumps your whole team by however much your single biggest creature's power is — protection and a team-wide finisher on the same card."
+  },
+  {
+    "name": "Betor, Kin to All",
+    "tags": ["combat-damage", "value-engine"],
+    "summary": "A tiered payoff that scales with your team's combined toughness — enough and you draw a card, untap your whole board, or even cut every opponent's life total in half, all off the same end step trigger."
+  },
+  {
+    "name": "Yenna, Redtooth Regent",
+    "tags": ["value-engine", "combo"],
+    "summary": "Repeatedly copies any enchantment you control as a nonlegendary token, untapping herself and scrying when it's specifically an Aura — an enchantress or constellation deck's best enchantment just keeps duplicating."
+  },
+  {
+    "name": "Renata, Called to the Hunt",
+    "tags": ["swarm", "voltron"],
+    "summary": "Scales with how devoted your board is to green, and every other creature you control enters with a free bonus +1/+1 counter — a green-heavy deck's whole curve quietly arrives bigger than printed."
+  },
+  {
+    "name": "Syr Ginger, the Meal Ender",
+    "tags": ["voltron", "aristocrats"],
+    "summary": "Grows a counter and scries every time one of your other artifacts dies, and can be sacrificed at any time for life equal to her current power — an artifact-sacrifice deck's growing threat doubles as an emergency lifegain button."
+  },
+  {
+    "name": "Lagomos, Hand of Hatred",
+    "tags": ["aristocrats", "swarm"],
+    "summary": "Makes a disposable, hasty attacking token every combat, and once five or more creatures have died at the table in a turn, taps to tutor literally any card to hand — a sacrifice-heavy deck's token generator doubles as a combo tutor once things get bloody enough."
+  },
+  {
+    "name": "Athreos, God of Passage",
+    "tags": ["resilient-threat"],
+    "summary": "Indestructible and usually not even a creature, so removal mostly misses — any creature of yours that dies comes back to your hand unless a chosen opponent pays 3 life to stop it, making your board nearly impossible to permanently thin out."
+  },
+  {
+    "name": "Fandaniel, Telophoroi Ascian",
+    "tags": ["stax", "spellslinger"],
+    "summary": "Every instant or sorcery you cast surveils you a card deeper, and every end step, each opponent either sacrifices a real creature or loses 2 life for every instant and sorcery sitting in your graveyard — a spellslinger deck's graveyard becomes the measuring stick for how much that choice hurts."
+  },
+  {
+    "name": "Gimli of the Glittering Caves",
+    "tags": ["combat-damage", "value-engine"],
+    "summary": "Grows a permanent counter every time another legendary creature enters, and double strike means every connection also makes a Treasure twice over — a legendary-tribal deck's normal curve turns him into a steadily bigger, self-funding beater."
+  },
+  {
+    "name": "Abdel Adrian, Gorion's Ward",
+    "tags": ["resilient-threat", "swarm"],
+    "summary": "Pulls any number of your own permanents safely out of harm's way the instant he enters (they come back the moment he leaves), and makes a Soldier token for every one tucked away — board-wipe insurance that builds an army as a side effect."
+  },
+  {
+    "name": "Gluntch, the Bestower",
+    "tags": ["value-engine"],
+    "summary": "Every end step, spreads the wealth around the table — counters to one player, a card to another, Treasures to a third, including yourself — a political group-hug engine that keeps everyone just happy enough to leave you alone."
   }
 ]
