@@ -7850,6 +7850,1366 @@
         "resilient-threat"
       ],
       "summary": "Every connection reveals cards equal to the damage dealt and lets you slam a creature and a land from among them straight onto the battlefield — and if he ever dies, he comes back as a land, safe from creature removal, until you've built up enough permanents to flip him back."
+    },
+    {
+      "name": "Akiri, Fearless Voyager",
+      "manaCost": "{1}{R}{W}",
+      "typeLine": "Legendary Creature — Kor Warrior",
+      "colorIdentity": [
+        "R",
+        "W"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/f/a/fa135775-abcd-4a21-abb7-3aeb5a39df28.jpg?1783915617",
+      "priceUsd": "1.02",
+      "scryfallUrl": "https://scryfall.com/card/cmm/335/akiri-fearless-voyager?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/akiri-fearless-voyager",
+      "tags": [
+        "voltron"
+      ],
+      "summary": "Draws a card every time you attack with an equipped creature, and can unattach an Equipment to make that creature indestructible on the spot — an equipment deck's card draw and a built-in way to dodge removal mid-combat."
+    },
+    {
+      "name": "Pearl-Ear, Imperial Advisor",
+      "manaCost": "{1}{W}{W}",
+      "typeLine": "Legendary Creature — Fox Advisor",
+      "colorIdentity": [
+        "W"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/7/e/7e8d6bc1-4609-4802-a4b6-7e75fdae186c.jpg?1783903804",
+      "priceUsd": "0.32",
+      "scryfallUrl": "https://scryfall.com/card/soc/160/pearl-ear-imperial-advisor?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/pearl-ear-imperial-advisor",
+      "tags": [
+        "voltron"
+      ],
+      "summary": "Makes your enchantment spells cheaper for every Aura you already control, and casting an Aura onto something already modified draws a card — an aura voltron deck's spells get cheaper and more rewarding the more it's already invested."
+    },
+    {
+      "name": "Kwain, Itinerant Meddler",
+      "manaCost": "{W}{U}",
+      "typeLine": "Legendary Creature — Rabbit Wizard",
+      "colorIdentity": [
+        "U",
+        "W"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/f/5/f571fef1-1fd2-4355-b803-5edccb6f4b94.jpg?1783928771",
+      "priceUsd": "0.28",
+      "scryfallUrl": "https://scryfall.com/card/cmr/284/kwain-itinerant-meddler?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/kwain-itinerant-meddler",
+      "tags": [
+        "value-engine"
+      ],
+      "summary": "A repeatable, fully symmetric draw-and-lifegain engine — everyone gets the option, but you're the one choosing when to pull the trigger, so it fires exactly when it benefits you most."
+    },
+    {
+      "name": "Balmor, Battlemage Captain",
+      "manaCost": "{U}{R}",
+      "typeLine": "Legendary Creature — Bird Wizard",
+      "colorIdentity": [
+        "R",
+        "U"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/0/b/0b45ab13-9bb6-48af-8b37-d97b25801ac8.jpg?1783909054",
+      "priceUsd": "0.28",
+      "scryfallUrl": "https://scryfall.com/card/fdn/237/balmor-battlemage-captain?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/balmor-battlemage-captain",
+      "tags": [
+        "spellslinger"
+      ],
+      "summary": "Every instant or sorcery you cast pumps your whole team and grants trample until end of turn — a spellslinger deck's normal removal and card draw doubles as a combat trick for the whole board."
+    },
+    {
+      "name": "Liesa, Forgotten Archangel",
+      "manaCost": "{2}{W}{W}{B}",
+      "typeLine": "Legendary Creature — Angel",
+      "colorIdentity": [
+        "B",
+        "W"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/1/0/106b6b43-1881-417b-97f5-f5b050eb98fd.jpg?1783908075",
+      "priceUsd": "2.26",
+      "scryfallUrl": "https://scryfall.com/card/inr/243/liesa-forgotten-archangel?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/liesa-forgotten-archangel",
+      "tags": [
+        "resilient-threat",
+        "stax"
+      ],
+      "summary": "Your creatures that die come back to your hand instead of staying dead, while anything that would die under an opponent's control gets exiled instead — your board is nearly impossible to permanently remove, and theirs loses access to the graveyard entirely."
+    },
+    {
+      "name": "Koma, World-Eater",
+      "manaCost": "{3}{G}{G}{U}{U}",
+      "typeLine": "Legendary Creature — Serpent",
+      "colorIdentity": [
+        "G",
+        "U"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/c/3/c3b92caa-3401-4b11-9515-152f3e057c05.jpg?1783909091",
+      "priceUsd": "0.84",
+      "scryfallUrl": "https://scryfall.com/card/fdn/121/koma-world-eater?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/koma-world-eater",
+      "tags": [
+        "swarm",
+        "resilient-threat"
+      ],
+      "summary": "A heavily warded, uncounterable threat that floods the board with four 3/3 Serpent tokens every single time he connects — one unblocked hit and you've got an army."
+    },
+    {
+      "name": "General Kreat, the Boltbringer",
+      "manaCost": "{2}{R}",
+      "typeLine": "Legendary Creature — Goblin Soldier",
+      "colorIdentity": [
+        "R"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/2/2/226fc101-abcc-4ed4-8c0b-3677dc8d8f0a.jpg?1783908856",
+      "priceUsd": "7.78",
+      "scryfallUrl": "https://scryfall.com/card/j25/48/general-kreat-the-boltbringer?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/general-kreat-the-boltbringer",
+      "tags": [
+        "swarm",
+        "group-slug"
+      ],
+      "summary": "Every Goblin attack brings along a free token already swinging, and any other creature that enters — tokens included — pings every opponent for 1: a goblin-tribal go-wide plan quietly burns the table down at the same time."
+    },
+    {
+      "name": "Brudiclad, Telchor Engineer",
+      "manaCost": "{4}{U}{R}",
+      "typeLine": "Legendary Artifact Creature — Phyrexian Artificer",
+      "colorIdentity": [
+        "R",
+        "U"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/d/2/d24bf1df-5087-4ad6-a1aa-4eda2340cd8b.jpg?1783903759",
+      "priceUsd": "0.32",
+      "scryfallUrl": "https://scryfall.com/card/soc/299/brudiclad-telchor-engineer?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/brudiclad-telchor-engineer",
+      "tags": [
+        "swarm"
+      ],
+      "summary": "Makes a hasty token every combat, then can turn every other token you control into a copy of your best one — a token swarm deck's army can suddenly become dozens of your single scariest creature at once."
+    },
+    {
+      "name": "Ruby, Daring Tracker",
+      "manaCost": "{R}{G}",
+      "typeLine": "Legendary Creature — Human Scout",
+      "colorIdentity": [
+        "G",
+        "R"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/f/e/fe3e7dd2-b66d-4218-9fde-f84bec26b7bf.jpg?1783909051",
+      "priceUsd": "0.26",
+      "scryfallUrl": "https://scryfall.com/card/fdn/245/ruby-daring-tracker?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/ruby-daring-tracker",
+      "tags": [
+        "combat-damage",
+        "value-engine"
+      ],
+      "summary": "Gets bigger on attack as long as you control something big enough to back her up, and taps for mana on the side — a simple, efficient beater for a deck that already wants a few large creatures around."
+    },
+    {
+      "name": "Nashi, Moon Sage's Scion",
+      "manaCost": "{1}{B}{B}",
+      "typeLine": "Legendary Creature — Rat Ninja",
+      "colorIdentity": [
+        "B"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/1/e/1e62de3b-6a41-43e3-93ad-9a1e3894be3b.jpg?1783911927",
+      "priceUsd": "2.33",
+      "scryfallUrl": "https://scryfall.com/card/otc/143/nashi-moon-sages-scion?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/nashi-moon-sages-scion",
+      "tags": [
+        "voltron",
+        "value-engine"
+      ],
+      "summary": "Ninjutsu swaps her in for an unblocked attacker, and every connection exiles the top card of everyone's library — including opponents' — letting you cast one by paying life instead of mana."
+    },
+    {
+      "name": "Prosper, Tome-Bound",
+      "manaCost": "{2}{B}{R}",
+      "typeLine": "Legendary Creature — Tiefling Warlock",
+      "colorIdentity": [
+        "B",
+        "R"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/d/7/d743336e-d5c7-4053-a23d-92ec7581f74e.jpg?1783926259",
+      "priceUsd": "7.62",
+      "scryfallUrl": "https://scryfall.com/card/afc/2/prosper-tome-bound?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/prosper-tome-bound",
+      "tags": [
+        "value-engine"
+      ],
+      "summary": "Exiles a card off the top of your library every end step to play later, and casting any card this way earns you a Treasure — a steady, self-funding card advantage engine that never runs dry."
+    },
+    {
+      "name": "Klauth, Unrivaled Ancient",
+      "manaCost": "{5}{R}{G}",
+      "typeLine": "Legendary Creature — Dragon",
+      "colorIdentity": [
+        "G",
+        "R"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/7/f/7f5cf828-17b2-4105-9a9a-ee0ab720c2ee.jpg?1783926239",
+      "priceUsd": "11.20",
+      "scryfallUrl": "https://scryfall.com/card/afc/50/klauth-unrivaled-ancient?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/klauth-unrivaled-ancient",
+      "tags": [
+        "combat-damage",
+        "combo"
+      ],
+      "summary": "Every attack converts your whole team's combined power into mana that doesn't disappear at phase end — a wide, aggressive board turns straight into a massive pool of spell-casting mana after combat."
+    },
+    {
+      "name": "Kitsa, Otterball Elite",
+      "manaCost": "{1}{U}",
+      "typeLine": "Legendary Creature — Otter Wizard",
+      "colorIdentity": [
+        "U"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/c/8/c8ff751a-ec64-41d5-b22c-2a483ad9a9b2.jpg?1783910847",
+      "priceUsd": "4.93",
+      "scryfallUrl": "https://scryfall.com/card/blb/54/kitsa-otterball-elite?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/kitsa-otterball-elite",
+      "tags": [
+        "spellslinger"
+      ],
+      "summary": "Grows with prowess and can copy any instant or sorcery you control once she's big enough — a spellslinger deck's best removal or draw spell can double up for free."
+    },
+    {
+      "name": "Dragonhawk, Fate's Tempest",
+      "manaCost": "{3}{R}{R}",
+      "typeLine": "Legendary Creature — Bird Dragon",
+      "colorIdentity": [
+        "R"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/8/6/8659789c-6a2c-439f-a348-b9b1b06c55b8.jpg?1783910824",
+      "priceUsd": "3.84",
+      "scryfallUrl": "https://scryfall.com/card/blb/132/dragonhawk-fates-tempest?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/dragonhawk-fates-tempest",
+      "tags": [
+        "group-slug",
+        "value-engine"
+      ],
+      "summary": "Exiles cards off the top of your library scaled to how many big creatures you control, lets you play them until your next end step, then blasts every opponent for 2 for each one you didn't use — value and reach from the same trigger, whichever way it breaks."
+    },
+    {
+      "name": "Niv-Mizzet, Visionary",
+      "manaCost": "{4}{U}{R}",
+      "typeLine": "Legendary Creature — Dragon Wizard",
+      "colorIdentity": [
+        "R",
+        "U"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/7/a/7a69a618-d588-4745-8ede-0ff0a9f356f1.jpg?1783909092",
+      "priceUsd": "5.72",
+      "scryfallUrl": "https://scryfall.com/card/fdn/123/niv-mizzet-visionary?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/niv-mizzet-visionary",
+      "tags": [
+        "value-engine",
+        "group-slug"
+      ],
+      "summary": "No maximum hand size, and every point of noncombat damage you deal to an opponent — from any source — draws you that many cards: a burn or pinger-heavy deck turns its reach into a card-advantage engine."
+    },
+    {
+      "name": "Lier, Disciple of the Drowned",
+      "manaCost": "{3}{U}{U}",
+      "typeLine": "Legendary Creature — Human Wizard",
+      "colorIdentity": [
+        "U"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/b/8/b8b70585-e0ea-4cb4-9360-a8ab47626696.jpg?1783907103",
+      "priceUsd": "1.06",
+      "scryfallUrl": "https://scryfall.com/card/tdc/157/lier-disciple-of-the-drowned?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/lier-disciple-of-the-drowned",
+      "tags": [
+        "spellslinger",
+        "resilient-threat"
+      ],
+      "summary": "Makes every spell you cast uncounterable, and every instant or sorcery already in your graveyard gains flashback for its normal cost — a spellslinger deck's whole graveyard becomes replayable, free of interaction."
+    },
+    {
+      "name": "The Mindskinner",
+      "manaCost": "{U}{U}{U}",
+      "typeLine": "Legendary Enchantment Creature — Nightmare",
+      "colorIdentity": [
+        "U"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/7/f/7f1bb4c5-99be-46cc-ad54-7affb5f0144c.jpg?1783909491",
+      "priceUsd": "2.24",
+      "scryfallUrl": "https://scryfall.com/card/dsk/66/the-mindskinner?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/the-mindskinner",
+      "tags": [
+        "mill"
+      ],
+      "summary": "Unblockable on her own, and turns every point of damage any of your sources would deal to an opponent into that much mill instead — a burn or pinger-heavy deck's whole damage plan becomes a mill plan."
+    },
+    {
+      "name": "Kokusho, the Evening Star",
+      "manaCost": "{4}{B}{B}",
+      "typeLine": "Legendary Creature — Dragon Spirit",
+      "colorIdentity": [
+        "B"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/a/b/ab56cedb-1bcd-48a5-8503-a8e324e236ad.jpg?1783935537",
+      "priceUsd": "28.11",
+      "scryfallUrl": "https://scryfall.com/card/ima/95/kokusho-the-evening-star?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/kokusho-the-evening-star",
+      "tags": [
+        "drain"
+      ],
+      "summary": "A classic one-shot: the moment he dies, drains every opponent for 5 life at once and hands you all of it back — removal, a board wipe, or even a sacrifice of your own just turns into a huge life swing."
+    },
+    {
+      "name": "Bugenhagen, Wise Elder",
+      "manaCost": "{1}{G}",
+      "typeLine": "Legendary Creature — Human Shaman",
+      "colorIdentity": [
+        "G"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/9/9/99155fae-507a-4eab-918a-bdee021e2262.jpg?1783906352",
+      "priceUsd": "0.39",
+      "scryfallUrl": "https://scryfall.com/card/fic/66/bugenhagen-wise-elder?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/bugenhagen-wise-elder",
+      "tags": [
+        "value-engine"
+      ],
+      "summary": "Draws you a card every upkeep as long as you control something with power 7 or greater, and taps for any color on the side — a big-creature deck's steady card advantage and mana fixing in one."
+    },
+    {
+      "name": "Lightning, Army of One",
+      "manaCost": "{1}{R}{W}",
+      "typeLine": "Legendary Creature — Human Soldier",
+      "colorIdentity": [
+        "R",
+        "W"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/1/1/1103da9c-300c-406b-997d-9e5bb7cd02d6.jpg?1783906566",
+      "priceUsd": "10.10",
+      "scryfallUrl": "https://scryfall.com/card/fin/233/lightning-army-of-one?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/lightning-army-of-one",
+      "tags": [
+        "combat-damage",
+        "group-slug"
+      ],
+      "summary": "Once she connects, every point of damage anyone deals to that player or their permanents is doubled until your next turn — a single hit sets up a devastating follow-up from your whole team or any burn spell in the deck."
+    },
+    {
+      "name": "Rev, Tithe Extractor",
+      "manaCost": "{3}{B}",
+      "typeLine": "Legendary Creature — Human Rogue",
+      "colorIdentity": [
+        "B"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/8/b/8bf88010-799d-4217-8e79-308bec7ad2ff.jpg?1783908857",
+      "priceUsd": "22.57",
+      "scryfallUrl": "https://scryfall.com/card/j25/45/rev-tithe-extractor?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/rev-tithe-extractor",
+      "tags": [
+        "value-engine",
+        "combat-damage"
+      ],
+      "summary": "Hands out deathtouch on attack to make even your smallest creatures real threats in combat, and any connection nets a Treasure plus a card peeled off that opponent's library for you to cast — removal insurance and card advantage from the same attack."
+    },
+    {
+      "name": "Plargg and Nassari",
+      "manaCost": "{3}{R}{R}",
+      "typeLine": "Legendary Creature — Orc Efreet",
+      "colorIdentity": [
+        "R"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/e/6/e66ee7c6-23bc-4fef-a566-35aee2064bd9.jpg?1783903772",
+      "priceUsd": "0.24",
+      "scryfallUrl": "https://scryfall.com/card/soc/250/plargg-and-nassari?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/plargg-and-nassari",
+      "tags": [
+        "value-engine",
+        "combo"
+      ],
+      "summary": "Every upkeep, the whole table's libraries get cracked open and you get to freely cast up to two of whatever surfaces — minus whichever one card an opponent denies you — a steady stream of free spells pulled from everyone's deck, not just your own."
+    },
+    {
+      "name": "Shorikai, Genesis Engine",
+      "manaCost": "{2}{W}{U}",
+      "typeLine": "Legendary Artifact — Vehicle",
+      "colorIdentity": [
+        "U",
+        "W"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/9/6/969ac7dd-f3aa-4888-9ff0-d16a31b5e7a9.jpg?1783923999",
+      "priceUsd": "3.48",
+      "scryfallUrl": "https://scryfall.com/card/nec/4/shorikai-genesis-engine?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/shorikai-genesis-engine",
+      "tags": [
+        "value-engine",
+        "swarm"
+      ],
+      "summary": "Draws and filters two cards for one every time you tap her, each activation leaving behind a token that helps crew her (or other vehicles) later — a steady, self-sufficient card-advantage engine on an artifact that doesn't even need to attack to matter."
+    },
+    {
+      "name": "Ghoulcaller Gisa",
+      "manaCost": "{3}{B}{B}",
+      "typeLine": "Legendary Creature — Human Wizard",
+      "colorIdentity": [
+        "B"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/4/4/44d7906e-8a89-4644-acb5-46fbe97ab39f.jpg?1783915675",
+      "priceUsd": "3.37",
+      "scryfallUrl": "https://scryfall.com/card/cmm/161/ghoulcaller-gisa?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/ghoulcaller-gisa",
+      "tags": [
+        "aristocrats",
+        "swarm"
+      ],
+      "summary": "A direct sac outlet that converts any creature into that many 2/2 Zombie tokens based on its power — turn your biggest, most expendable creature into an instant zombie horde."
+    },
+    {
+      "name": "The Regalia",
+      "manaCost": "{4}",
+      "typeLine": "Legendary Artifact — Vehicle",
+      "colorIdentity": [],
+      "image": "https://cards.scryfall.io/normal/front/d/c/dc420e79-c483-474f-97cd-e9c6a636c306.jpg?1783906553",
+      "priceUsd": "2.15",
+      "scryfallUrl": "https://scryfall.com/card/fin/267/the-regalia?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/the-regalia",
+      "tags": [
+        "value-engine",
+        "combat-damage"
+      ],
+      "summary": "A cheaply crewed, hasty Vehicle that fetches a land onto the battlefield tapped every time it attacks — ramp that comes attached to an actual attacker instead of a dead card."
+    },
+    {
+      "name": "Alibou, Ancient Witness",
+      "manaCost": "{3}{R}{W}",
+      "typeLine": "Legendary Artifact Creature — Golem",
+      "colorIdentity": [
+        "R",
+        "W"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/1/0/10ff4bac-1f93-4dd3-987a-523a6f733a1e.jpg?1783906029",
+      "priceUsd": "0.43",
+      "scryfallUrl": "https://scryfall.com/card/eoc/113/alibou-ancient-witness?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/alibou-ancient-witness",
+      "tags": [
+        "combat-damage",
+        "value-engine"
+      ],
+      "summary": "Gives your whole artifact-creature army haste, and any attack with them blasts any target for damage equal to your tapped artifact count while scrying that many — an artifact-heavy swarm turns its attack step into direct reach and card selection."
+    },
+    {
+      "name": "Squee, the Immortal",
+      "manaCost": "{1}{R}{R}",
+      "typeLine": "Legendary Creature — Goblin",
+      "colorIdentity": [
+        "R"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/a/8/a8232acd-4645-489c-8cf1-4efdc75d9322.jpg?1783923257",
+      "priceUsd": "1.31",
+      "scryfallUrl": "https://scryfall.com/card/ncc/275/squee-the-immortal?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/squee-the-immortal",
+      "tags": [
+        "combo"
+      ],
+      "summary": "Can be recast from your graveyard or from exile forever — the perfect expendable sacrifice target for any engine that wants a creature to feed over and over without ever running out."
+    },
+    {
+      "name": "Dawnsire, Sunstar Dreadnought",
+      "manaCost": "{5}",
+      "typeLine": "Legendary Artifact — Spacecraft",
+      "colorIdentity": [],
+      "image": "https://cards.scryfall.io/normal/front/6/1/6133355c-3dcf-466a-b771-fe6c44d4fa4d.jpg?1783905921",
+      "priceUsd": "20.89",
+      "scryfallUrl": "https://scryfall.com/card/eoe/238/dawnsire-sunstar-dreadnought?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/dawnsire-sunstar-dreadnought",
+      "tags": [
+        "combat-damage",
+        "resilient-threat"
+      ],
+      "summary": "Build it up by stationing creatures onto it, and once it's charged enough, every attack can just obliterate a creature or planeswalker for 100 damage — and until it's fully stationed, it isn't even a creature, dodging most removal entirely."
+    },
+    {
+      "name": "Atraxa, Praetors' Voice",
+      "manaCost": "{G}{W}{U}{B}",
+      "typeLine": "Legendary Creature — Phyrexian Angel Horror",
+      "colorIdentity": [
+        "B",
+        "G",
+        "U",
+        "W"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/d/0/d0d33d52-3d28-4635-b985-51e126289259.jpg?1783930136",
+      "priceUsd": "26.57",
+      "scryfallUrl": "https://scryfall.com/card/2xm/190/atraxa-praetors-voice?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/atraxa-praetors-voice",
+      "tags": [
+        "value-engine",
+        "resilient-threat"
+      ],
+      "summary": "A famously efficient four-keyword body that also proliferates every single end step — any counters-matters strategy in the deck (planeswalkers, +1/+1 counters, poison, experience) just keeps growing on its own."
+    },
+    {
+      "name": "Orthion, Hero of Lavabrink",
+      "manaCost": "{3}{R}",
+      "typeLine": "Legendary Creature — Human Soldier",
+      "colorIdentity": [
+        "R"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/7/1/71dadbb3-7b8a-4656-973f-65a3284afe07.jpg?1783916901",
+      "priceUsd": "5.39",
+      "scryfallUrl": "https://scryfall.com/card/mom/334/orthion-hero-of-lavabrink?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/orthion-hero-of-lavabrink",
+      "tags": [
+        "combo"
+      ],
+      "summary": "Makes a temporary hasty copy of any creature you control for cheap, or five at once for a lot more mana — a single strong creature's ETB or attack trigger can snowball into an army-sized alpha strike."
+    },
+    {
+      "name": "Gonti, Night Minister",
+      "manaCost": "{2}{B}{B}",
+      "typeLine": "Legendary Creature — Aetherborn Rogue",
+      "colorIdentity": [
+        "B"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/d/7/d79ca40a-e5c0-4956-8df0-ecbd2a25656f.jpg?1783907895",
+      "priceUsd": "0.89",
+      "scryfallUrl": "https://scryfall.com/card/dft/87/gonti-night-minister?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/gonti-night-minister",
+      "tags": [
+        "value-engine"
+      ],
+      "summary": "Rewards anyone, including opponents, for casting a spell they don't own with a Treasure, and any creature that connects with one of your opponents — yours or another player's — gets to peek and steal a card off that opponent's library, castable with any color of mana."
+    },
+    {
+      "name": "Zul Ashur, Lich Lord",
+      "manaCost": "{1}{B}",
+      "typeLine": "Legendary Creature — Zombie Warlock",
+      "colorIdentity": [
+        "B"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/3/4/34ad4fdb-9805-45b3-ba20-e47a15d6ff38.jpg?1783909107",
+      "priceUsd": "0.65",
+      "scryfallUrl": "https://scryfall.com/card/fdn/77/zul-ashur-lich-lord?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/zul-ashur-lich-lord",
+      "tags": [
+        "combo",
+        "resilient-threat"
+      ],
+      "summary": "A cheap ward keeps him safe, and a repeatable tap ability lets you cast any Zombie straight from your graveyard — a zombie-tribal deck's recursion engine, replaying its best threats turn after turn."
+    },
+    {
+      "name": "Ioreth of the Healing House",
+      "manaCost": "{2}{U}",
+      "typeLine": "Legendary Creature — Human Cleric",
+      "colorIdentity": [
+        "U"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/0/3/03ab74cd-978a-49eb-9d38-bc8b472b3cef.jpg?1783916317",
+      "priceUsd": "0.37",
+      "scryfallUrl": "https://scryfall.com/card/ltr/56/ioreth-of-the-healing-house?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/ioreth-of-the-healing-house",
+      "tags": [
+        "value-engine"
+      ],
+      "summary": "Untaps any other permanent on demand, or two other legendary permanents at once — a flexible untap engine that doubles mana rocks, resets tapped creatures, or re-activates legendary utility pieces at will."
+    },
+    {
+      "name": "Y'shtola Rhul",
+      "manaCost": "{4}{U}{U}",
+      "typeLine": "Legendary Creature — Cat Druid",
+      "colorIdentity": [
+        "U"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/a/e/aef218fa-13a4-4653-95d6-6b3ef1b33a92.jpg?1783906625",
+      "priceUsd": "5.11",
+      "scryfallUrl": "https://scryfall.com/card/fin/86/yshtola-rhul?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/yshtola-rhul",
+      "tags": [
+        "combo"
+      ],
+      "summary": "Blinks one of your own creatures for free every end step, and the first time that happens each turn, you get a whole additional end step to do it again — a strong ETB creature can trigger twice every single turn."
+    },
+    {
+      "name": "Ureni of the Unwritten",
+      "manaCost": "{4}{G}{U}{R}",
+      "typeLine": "Legendary Creature — Spirit Dragon",
+      "colorIdentity": [
+        "G",
+        "R",
+        "U"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/f/5/f54ecbf1-83df-4486-bd6a-7d1f173b6863.jpg?1783907187",
+      "priceUsd": "19.16",
+      "scryfallUrl": "https://scryfall.com/card/tdc/9/ureni-of-the-unwritten?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/ureni-of-the-unwritten",
+      "tags": [
+        "swarm",
+        "combat-damage"
+      ],
+      "summary": "Every time she enters or attacks, dig eight cards deep and slam any Dragon found straight onto the battlefield for free — a Dragon tribal deck's curve gets cheated out ahead of schedule, repeatedly."
+    },
+    {
+      "name": "Valgavoth, Harrower of Souls",
+      "manaCost": "{2}{B}{R}",
+      "typeLine": "Legendary Creature — Elder Demon",
+      "colorIdentity": [
+        "B",
+        "R"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/8/d/8d7c1f6c-af45-4449-8cf8-e13830b3df8a.jpg?1783909662",
+      "priceUsd": "25.96",
+      "scryfallUrl": "https://scryfall.com/card/dsc/6/valgavoth-harrower-of-souls?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/valgavoth-harrower-of-souls",
+      "tags": [
+        "value-engine",
+        "combat-damage"
+      ],
+      "summary": "Grows a permanent counter and draws you a card every time any opponent loses life for the first time in their turn — pairs naturally with any drain, burn, or edict effect already doing that work elsewhere in the deck."
+    },
+    {
+      "name": "Agent of the Iron Throne",
+      "manaCost": "{2}{B}",
+      "typeLine": "Legendary Enchantment — Background",
+      "colorIdentity": [
+        "B"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/5/a/5a5984d3-1e76-4d97-9373-b59cfa9c38ae.jpg?1783922772",
+      "priceUsd": "0.53",
+      "scryfallUrl": "https://scryfall.com/card/clb/107/agent-of-the-iron-throne?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/agent-of-the-iron-throne",
+      "tags": [
+        "aristocrats",
+        "drain"
+      ],
+      "summary": "A Background that turns your commander into a passive drain engine — any time one of your own artifacts or creatures dies, every opponent loses a life, rewarding exactly the kind of sacrifice-heavy deck built around losing permanents on purpose."
+    },
+    {
+      "name": "Samwise Gamgee",
+      "manaCost": "{G}{W}",
+      "typeLine": "Legendary Creature — Halfling Peasant",
+      "colorIdentity": [
+        "G",
+        "W"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/a/1/a1b6f13e-63d0-46bf-aa57-23c2dbdf62dd.jpg?1783916249",
+      "priceUsd": "2.00",
+      "scryfallUrl": "https://scryfall.com/card/ltr/222/samwise-gamgee?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/samwise-gamgee",
+      "tags": [
+        "value-engine",
+        "swarm"
+      ],
+      "summary": "Every other nontoken creature that enters leaves behind a Food, and three Foods can be cashed in to return any artifact, legendary, or Saga from your graveyard to hand — steady value that turns your normal creature casts into recursion fuel."
+    },
+    {
+      "name": "God-Eternal Oketra",
+      "manaCost": "{3}{W}{W}",
+      "typeLine": "Legendary Creature — Zombie God",
+      "colorIdentity": [
+        "W"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/d/f/df70f155-2336-421c-8a9d-69772d2b51a8.jpg?1783933481",
+      "priceUsd": "0.80",
+      "scryfallUrl": "https://scryfall.com/card/war/16/god-eternal-oketra?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/god-eternal-oketra",
+      "tags": [
+        "swarm",
+        "resilient-threat"
+      ],
+      "summary": "Every creature spell you cast makes a free 4/4 Zombie token, and if she ever dies or gets exiled, she just slots back into your library three cards from the top instead of leaving for good — a steady army-builder that's remarkably hard to permanently lose."
+    },
+    {
+      "name": "The Queen of Dale",
+      "manaCost": "{1}{W}",
+      "typeLine": "Legendary Creature — Human Noble",
+      "colorIdentity": [
+        "W"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/c/9/c977fb5f-4436-41d0-af68-93b6d05897e5.jpg?1784376948",
+      "priceUsd": "17.86",
+      "scryfallUrl": "https://scryfall.com/card/hob/24/the-queen-of-dale?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/the-queen-of-dale",
+      "tags": [
+        "value-engine",
+        "swarm"
+      ],
+      "summary": "Every opponent's first noncreature spell each turn lets you loot a card, and discarding something nonland that way also makes you a Soldier token — a political value engine that turns a table full of removal and card draw into your own filtering and tokens."
+    },
+    {
+      "name": "Bruenor Battlehammer",
+      "manaCost": "{2}{R}{W}",
+      "typeLine": "Legendary Creature — Dwarf Warrior",
+      "colorIdentity": [
+        "R",
+        "W"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/5/3/53e1eb00-412e-4c25-bc7b-6d074330fd97.jpg?1783926450",
+      "priceUsd": "1.63",
+      "scryfallUrl": "https://scryfall.com/card/afr/219/bruenor-battlehammer?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/bruenor-battlehammer",
+      "tags": [
+        "voltron"
+      ],
+      "summary": "Every Equipment attached to any creature you control gives it +2/+0, and the first equip activation each turn is free — an equipment deck's whole board benefits, not just one voltron target."
+    },
+    {
+      "name": "Bruna, the Fading Light",
+      "manaCost": "{5}{W}{W}",
+      "typeLine": "Legendary Creature — Angel Horror",
+      "colorIdentity": [
+        "W"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/6/f/6fccdb60-5fce-4a6e-a709-b986f9a4b653.jpg?1783908189",
+      "priceUsd": "4.12",
+      "scryfallUrl": "https://scryfall.com/card/inr/14/bruna-the-fading-light?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/bruna-the-fading-light",
+      "tags": [
+        "combo"
+      ],
+      "summary": "Reanimates an Angel or Human from your graveyard the instant you cast her, and melds with Gisela, the Broken Blade into one of the biggest bomb finishers in the game if you ever have both on the battlefield together."
+    },
+    {
+      "name": "Arabella, Abandoned Doll",
+      "manaCost": "{R}{W}",
+      "typeLine": "Legendary Artifact Creature — Toy",
+      "colorIdentity": [
+        "R",
+        "W"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/f/6/f683d5a1-b8bf-446f-9fe3-88a4398bf3cf.jpg?1783909446",
+      "priceUsd": "0.51",
+      "scryfallUrl": "https://scryfall.com/card/dsk/208/arabella-abandoned-doll?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/arabella-abandoned-doll",
+      "tags": [
+        "group-slug",
+        "swarm"
+      ],
+      "summary": "Every attack blasts each opponent and gains you that much life, scaled to how many small (power 2 or less) creatures you control — a token-swarm deck's wide board of 1/1s converts directly into reach and lifegain."
+    },
+    {
+      "name": "The Earth King",
+      "manaCost": "{3}{G}",
+      "typeLine": "Legendary Creature — Human Noble Ally",
+      "colorIdentity": [
+        "G"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/a/8/a8d5dca6-381a-4361-b265-27de8d04335c.jpg?1783904945",
+      "priceUsd": "1.46",
+      "scryfallUrl": "https://scryfall.com/card/tla/172/the-earth-king?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/the-earth-king",
+      "tags": [
+        "value-engine",
+        "combat-damage"
+      ],
+      "summary": "Enters with a free 4/4, and any attack involving your power-4-or-greater creatures fetches that many basic lands straight onto the battlefield — a big-creature deck ramps itself just by doing what it already wants to do."
+    },
+    {
+      "name": "Emrakul, the World Anew",
+      "manaCost": "{12}",
+      "typeLine": "Legendary Creature — Eldrazi",
+      "colorIdentity": [],
+      "image": "https://cards.scryfall.io/normal/front/b/9/b914bfd9-5be3-4459-a68a-9b3ea2747bbc.jpg?1783911308",
+      "priceUsd": "6.94",
+      "scryfallUrl": "https://scryfall.com/card/mh3/6/emrakul-the-world-anew?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/emrakul-the-world-anew",
+      "tags": [
+        "combo",
+        "stax"
+      ],
+      "summary": "The moment you cast her, you take control of every single creature a chosen opponent has — a one-sided board takeover, though if she ever leaves the battlefield you'll have to sacrifice your whole board as the price."
+    },
+    {
+      "name": "Dionus, Elvish Archdruid",
+      "manaCost": "{3}{G}",
+      "typeLine": "Legendary Creature — Elf Druid",
+      "colorIdentity": [
+        "G"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/5/a/5a3dfd71-9ec0-4842-b99d-c1833679f0c5.jpg?1783908855",
+      "priceUsd": "13.32",
+      "scryfallUrl": "https://scryfall.com/card/j25/52/dionus-elvish-archdruid?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/dionus-elvish-archdruid",
+      "tags": [
+        "swarm",
+        "value-engine"
+      ],
+      "summary": "Any Elf you control that taps during your turn untaps itself and grows a permanent counter — an elf-tribal deck's mana dorks and attackers both keep coming back bigger and better."
+    },
+    {
+      "name": "Gogo, Mysterious Mime",
+      "manaCost": "{3}{R}",
+      "typeLine": "Legendary Creature — Wizard",
+      "colorIdentity": [
+        "R"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/0/d/0db05dc8-03f8-4ab4-9ca3-2aaaa0099eb4.jpg?1783906356",
+      "priceUsd": "0.79",
+      "scryfallUrl": "https://scryfall.com/card/fic/56/gogo-mysterious-mime?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/gogo-mysterious-mime",
+      "tags": [
+        "combo",
+        "combat-damage"
+      ],
+      "summary": "Turns himself into a copy of your best creature right before combat, pumping both of them and forcing a double attack — a flexible way to get two copies of your scariest threat swinging in the same turn."
+    },
+    {
+      "name": "Cid, Freeflier Pilot",
+      "manaCost": "{1}{W}",
+      "typeLine": "Legendary Creature — Human Warrior Pilot",
+      "colorIdentity": [
+        "W"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/a/f/afa9e3e6-a633-46ad-b52a-48574b2f3d07.jpg?1783906369",
+      "priceUsd": "0.34",
+      "scryfallUrl": "https://scryfall.com/card/fic/13/cid-freeflier-pilot?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/cid-freeflier-pilot",
+      "tags": [
+        "voltron"
+      ],
+      "summary": "Makes your Equipment and Vehicle spells cheaper, flies on your own turn, and can bring any Equipment or Vehicle back from the graveyard to your hand — a vehicle-or-equipment deck's discount and recursion engine in one."
+    },
+    {
+      "name": "Thalia, Guardian of Thraben",
+      "manaCost": "{1}{W}",
+      "typeLine": "Legendary Creature — Human Soldier",
+      "colorIdentity": [
+        "W"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/c/9/c9f8b8fb-1cd8-450e-a1fe-892e7a323479.jpg?1783924909",
+      "priceUsd": "0.42",
+      "scryfallUrl": "https://scryfall.com/card/vow/38/thalia-guardian-of-thraben?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/thalia-guardian-of-thraben",
+      "tags": [
+        "stax"
+      ],
+      "summary": "A simple, symmetric tax that makes every noncreature spell cost 1 more — brutal against control and combo decks leaning on cheap interaction, while a creature-focused deck barely notices."
+    },
+    {
+      "name": "Lord Skitter, Sewer King",
+      "manaCost": "{2}{B}",
+      "typeLine": "Legendary Creature — Rat Noble",
+      "colorIdentity": [
+        "B"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/7/2/729877be-4894-4ef5-9e60-de8a8fb2bdc0.jpg?1783915106",
+      "priceUsd": "3.69",
+      "scryfallUrl": "https://scryfall.com/card/woe/97/lord-skitter-sewer-king?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/lord-skitter-sewer-king",
+      "tags": [
+        "swarm",
+        "stax"
+      ],
+      "summary": "Every Rat you cast strips a card from an opponent's graveyard, and he makes a fresh Rat token every combat — a rat-tribal swarm quietly denies the table's graveyard strategies while building its own army."
+    },
+    {
+      "name": "Y'shtola, Night's Blessed",
+      "manaCost": "{1}{W}{U}{B}",
+      "typeLine": "Legendary Creature — Cat Warlock",
+      "colorIdentity": [
+        "B",
+        "U",
+        "W"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/c/7/c7f2c2d5-e052-49e8-b5de-712858c2ea78.jpg?1783906373",
+      "priceUsd": "4.95",
+      "scryfallUrl": "https://scryfall.com/card/fic/7/yshtola-nights-blessed?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/yshtola-nights-blessed",
+      "tags": [
+        "drain",
+        "value-engine"
+      ],
+      "summary": "Draws you a card at end step any time anyone at the table lost 4 or more life that turn, and every big noncreature spell you cast drains each opponent for 2 — a control-ish shell turns its normal removal and card draw into both reach and card advantage."
+    },
+    {
+      "name": "The Indomitable",
+      "manaCost": "{2}{U}{U}",
+      "typeLine": "Legendary Artifact — Vehicle",
+      "colorIdentity": [
+        "U"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/e/6/e6456329-b521-474b-bfb5-bfcd7e52b5f8.jpg?1783913913",
+      "priceUsd": "3.35",
+      "scryfallUrl": "https://scryfall.com/card/lcc/75/the-indomitable?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/the-indomitable",
+      "tags": [
+        "value-engine",
+        "resilient-threat"
+      ],
+      "summary": "Draws a card every time any of your creatures connects, crews cheaply, and can even be cast straight from the graveyard if you've got enough tapped Pirates or Vehicles — a pirate-tribal deck's card-advantage engine that's hard to lose for good."
+    },
+    {
+      "name": "Kozilek, the Broken Reality",
+      "manaCost": "{9}",
+      "typeLine": "Legendary Creature — Eldrazi",
+      "colorIdentity": [],
+      "image": "https://cards.scryfall.io/normal/front/0/4/04066abb-44d2-4730-9cc3-2584bc4c7d8c.jpg?1783911307",
+      "priceUsd": "4.99",
+      "scryfallUrl": "https://scryfall.com/card/mh3/10/kozilek-the-broken-reality?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/kozilek-the-broken-reality",
+      "tags": [
+        "value-engine",
+        "combat-damage"
+      ],
+      "summary": "Instantly draws you up to four cards by forcing players to manifest cards from their hands, and pumps every other colorless creature you control by +3/+2 — a colorless tribal deck's huge card-advantage bomb and anthem in one."
+    },
+    {
+      "name": "The Seriema",
+      "manaCost": "{1}{W}{W}",
+      "typeLine": "Legendary Artifact — Spacecraft",
+      "colorIdentity": [
+        "W"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/d/e/dec91ec3-42d3-4922-96f0-dbb50a576084.jpg?1783905989",
+      "priceUsd": "3.70",
+      "scryfallUrl": "https://scryfall.com/card/eoe/35/the-seriema?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/the-seriema",
+      "tags": [
+        "value-engine",
+        "resilient-threat"
+      ],
+      "summary": "Tutors any legendary creature straight to your hand when she enters, and once stationed up enough, makes every other tapped legendary creature you control indestructible — a legendary-tribal deck's toolbox and protection in one."
+    },
+    {
+      "name": "Pantlaza, Sun-Favored",
+      "manaCost": "{2}{R}{G}{W}",
+      "typeLine": "Legendary Creature — Dinosaur",
+      "colorIdentity": [
+        "G",
+        "R",
+        "W"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/2/5/2524645e-b066-4351-885b-10faa8d819d7.jpg?1783913937",
+      "priceUsd": "5.98",
+      "scryfallUrl": "https://scryfall.com/card/lcc/4/pantlaza-sun-favored?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/pantlaza-sun-favored",
+      "tags": [
+        "value-engine",
+        "combo"
+      ],
+      "summary": "Any Dinosaur that enters, including herself, lets you discover a free spell costing up to that creature's toughness — a dinosaur-tribal deck's normal curve digs up extra spells to cast for free, once every turn."
+    },
+    {
+      "name": "Ilharg, the Raze-Boar",
+      "manaCost": "{3}{R}{R}",
+      "typeLine": "Legendary Creature — Boar God",
+      "colorIdentity": [
+        "R"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/3/d/3d397fc3-fd4e-45ad-ad40-0f8a585c15fd.jpg?1783913313",
+      "priceUsd": "9.70",
+      "scryfallUrl": "https://scryfall.com/card/rvr/113/ilharg-the-raze-boar?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/ilharg-the-raze-boar",
+      "tags": [
+        "combat-damage",
+        "resilient-threat"
+      ],
+      "summary": "Every attack cheats any creature from your hand straight onto the battlefield already attacking, bouncing it back to hand afterward to do it again — and if he ever dies, he just goes back into your library three cards deep instead of leaving for good."
+    },
+    {
+      "name": "Glóin, Dwarf Emissary",
+      "manaCost": "{2}{R}",
+      "typeLine": "Legendary Creature — Dwarf Advisor",
+      "colorIdentity": [
+        "R"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/8/6/868a2aa7-bcaf-409b-8802-d00ee1f2ae77.jpg?1783916283",
+      "priceUsd": "1.44",
+      "scryfallUrl": "https://scryfall.com/card/ltr/132/gl%C3%B3in-dwarf-emissary?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/glin-dwarf-emissary",
+      "tags": [
+        "value-engine",
+        "group-slug"
+      ],
+      "summary": "Every artifact, legendary, or Saga you cast makes a Treasure, and cashing one in goads an opponent's creature into attacking someone else — ramp and political disruption from the same card."
+    },
+    {
+      "name": "Alandra, Sky Dreamer",
+      "manaCost": "{2}{U}{U}",
+      "typeLine": "Legendary Creature — Merfolk Wizard",
+      "colorIdentity": [
+        "U"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/5/4/54bf48d4-e350-4ca7-87da-ce04fefd4610.jpg?1783913021",
+      "priceUsd": "10.01",
+      "scryfallUrl": "https://scryfall.com/card/mkc/94/alandra-sky-dreamer?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/alandra-sky-dreamer",
+      "tags": [
+        "swarm",
+        "value-engine"
+      ],
+      "summary": "Your second card draw each turn makes a flying Drake token, and your fifth pumps her and every Drake by however many cards are in your hand — a heavy card-draw deck builds an ever-growing flying army as a side effect."
+    },
+    {
+      "name": "Vega, the Watcher",
+      "manaCost": "{1}{W}{U}",
+      "typeLine": "Legendary Creature — Bird Spirit",
+      "colorIdentity": [
+        "U",
+        "W"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/2/8/28fced7f-3078-4a54-8f76-0ef14c732e97.jpg?1783928189",
+      "priceUsd": "0.25",
+      "scryfallUrl": "https://scryfall.com/card/khm/233/vega-the-watcher?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/vega-the-watcher",
+      "tags": [
+        "value-engine"
+      ],
+      "summary": "Draws a card every time you cast a spell from anywhere other than your hand — flashback, foretell, suspend, exile-cast effects, graveyard recursion, all of it refills your hand just for using them."
+    },
+    {
+      "name": "Weatherlight",
+      "manaCost": "{4}",
+      "typeLine": "Legendary Artifact — Vehicle",
+      "colorIdentity": [],
+      "image": "https://cards.scryfall.io/normal/front/c/8/c86cf087-c50a-487a-bc1a-eee5410f14d9.jpg?1783923937",
+      "priceUsd": "1.30",
+      "scryfallUrl": "https://scryfall.com/card/nec/165/weatherlight?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/weatherlight",
+      "tags": [
+        "value-engine"
+      ],
+      "summary": "Every connection lets you dig five cards deep for an artifact, legendary, or Saga straight to your hand — a historic-matters deck's evasive, crewable card-selection engine."
+    },
+    {
+      "name": "Karn, Legacy Reforged",
+      "manaCost": "{5}",
+      "typeLine": "Legendary Artifact Creature — Golem",
+      "colorIdentity": [],
+      "image": "https://cards.scryfall.io/normal/front/4/2/4219b5ea-a252-4d76-a60a-9674340e8ed3.jpg?1783916509",
+      "priceUsd": "19.29",
+      "scryfallUrl": "https://scryfall.com/card/mat/49/karn-legacy-reforged?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/karn-legacy-reforged",
+      "tags": [
+        "value-engine",
+        "combo"
+      ],
+      "summary": "Scales with your single most expensive artifact, and every upkeep floods you with colorless mana — restricted to artifact spells, but it doesn't disappear at phase end — a huge, ramping threat for an artifact-heavy deck."
+    },
+    {
+      "name": "Odric, Master Tactician",
+      "manaCost": "{2}{W}{W}",
+      "typeLine": "Legendary Creature — Human Soldier",
+      "colorIdentity": [
+        "W"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/1/3/13bfcec9-a789-41f1-aa3d-4e4cdd7555b2.jpg?1783915716",
+      "priceUsd": "0.36",
+      "scryfallUrl": "https://scryfall.com/card/cmm/46/odric-master-tactician?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/odric-master-tactician",
+      "tags": [
+        "combat-damage"
+      ],
+      "summary": "Attack with him and three or more other creatures, and you get to decide how every creature in the combat blocks — total control over a combat step that would otherwise be entirely up to your opponents."
+    },
+    {
+      "name": "Gisela, the Broken Blade",
+      "manaCost": "{2}{W}{W}",
+      "typeLine": "Legendary Creature — Angel Horror",
+      "colorIdentity": [
+        "W"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/0/4/04506bad-3856-4184-8dda-941ded60f41a.jpg?1783908181",
+      "priceUsd": "23.27",
+      "scryfallUrl": "https://scryfall.com/card/inr/24/gisela-the-broken-blade?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/gisela-the-broken-blade",
+      "tags": [
+        "combo",
+        "combat-damage"
+      ],
+      "summary": "A strong flying lifelink beater on her own, and the other half of the Bruna meld — get both on the battlefield together and they combine into one of the game's biggest bomb finishers."
+    },
+    {
+      "name": "Zack Fair",
+      "manaCost": "{W}",
+      "typeLine": "Legendary Creature — Human Soldier",
+      "colorIdentity": [
+        "W"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/f/2/f21f9161-5945-40da-8da0-446f6a4a1c23.jpg?1783906640",
+      "priceUsd": "0.28",
+      "scryfallUrl": "https://scryfall.com/card/fin/45/zack-fair?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/zack-fair",
+      "tags": [
+        "voltron",
+        "aristocrats"
+      ],
+      "summary": "Sacrifice him to make any creature indestructible while handing it all his +1/+1 counters and whatever Equipment he was wearing — a built-in way to protect your real threat and upgrade it at the same time."
+    },
+    {
+      "name": "Tifa Lockhart",
+      "manaCost": "{1}{G}",
+      "typeLine": "Legendary Creature — Human Monk",
+      "colorIdentity": [
+        "G"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/f/b/fb781323-2746-405d-a9b2-e778c037a6e9.jpg?1783906580",
+      "priceUsd": "2.88",
+      "scryfallUrl": "https://scryfall.com/card/fin/206/tifa-lockhart?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/tifa-lockhart",
+      "tags": [
+        "combat-damage"
+      ],
+      "summary": "Every extra land drop doubles her power for the turn — in a ramp-heavy deck hitting multiple land drops, she can go from modest to lethal in a single turn."
+    },
+    {
+      "name": "Doc Aurlock, Grizzled Genius",
+      "manaCost": "{G}{U}",
+      "typeLine": "Legendary Creature — Bear Druid",
+      "colorIdentity": [
+        "G",
+        "U"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/6/f/6fc27b30-8c8e-434c-a72c-e1d409efc1ae.jpg?1783911796",
+      "priceUsd": "0.39",
+      "scryfallUrl": "https://scryfall.com/card/otj/201/doc-aurlock-grizzled-genius?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/doc-aurlock-grizzled-genius",
+      "tags": [
+        "value-engine",
+        "combo"
+      ],
+      "summary": "Makes everything you cast from your graveyard or exile two mana cheaper, and discounts plotting too — a flashback, escape, or suspend-heavy deck's whole recursion plan gets dramatically more efficient."
+    },
+    {
+      "name": "Inga and Esika",
+      "manaCost": "{2}{G}{U}",
+      "typeLine": "Legendary Creature — Human God",
+      "colorIdentity": [
+        "G",
+        "U"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/0/a/0aa97506-b943-4443-96b1-1b49f57d80aa.jpg?1783916948",
+      "priceUsd": "2.04",
+      "scryfallUrl": "https://scryfall.com/card/mom/229/inga-and-esika?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/inga-and-esika",
+      "tags": [
+        "value-engine",
+        "swarm"
+      ],
+      "summary": "Every creature you control becomes a mana source for casting more creatures, and spending three or more of that creature-mana on a single creature spell draws you a card — a creature-heavy deck ramps itself into its own payoff."
+    },
+    {
+      "name": "Teval, the Balanced Scale",
+      "manaCost": "{1}{B}{G}{U}",
+      "typeLine": "Legendary Creature — Spirit Dragon",
+      "colorIdentity": [
+        "B",
+        "G",
+        "U"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/b/5/b5d1955a-9ff0-4f8b-9af8-341371957299.jpg?1783907184",
+      "priceUsd": "8.50",
+      "scryfallUrl": "https://scryfall.com/card/tdc/8/teval-the-balanced-scale?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/teval-the-balanced-scale",
+      "tags": [
+        "mill",
+        "swarm"
+      ],
+      "summary": "Mills himself for three on every attack and can bring a land back from the graveyard each time, while any card leaving your graveyard afterward — recursion, flashback, exile effects — spins off a free 2/2 Zombie token."
+    },
+    {
+      "name": "Gwenom, Remorseless",
+      "manaCost": "{3}{B}{B}",
+      "typeLine": "Legendary Creature — Symbiote Spider Hero",
+      "colorIdentity": [
+        "B"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/4/6/46b6cc5d-7a37-4e8b-a1a5-9a573056610c.jpg?1783905344",
+      "priceUsd": "4.25",
+      "scryfallUrl": "https://scryfall.com/card/spm/56/gwenom-remorseless?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/gwenom-remorseless",
+      "tags": [
+        "value-engine",
+        "combo"
+      ],
+      "summary": "Deathtouch and lifelink make her safe and sustaining in combat, and every attack lets you play straight off the top of your library for the rest of the turn by paying life instead of mana — a temporary, attack-gated burst of free spells."
+    },
+    {
+      "name": "Tinybones, Bauble Burglar",
+      "manaCost": "{1}{B}",
+      "typeLine": "Legendary Creature — Skeleton Rogue",
+      "colorIdentity": [
+        "B"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/f/f/ff3d85bc-ef2d-4251-baf4-a14bd0cee61e.jpg?1783909107",
+      "priceUsd": "1.05",
+      "scryfallUrl": "https://scryfall.com/card/fdn/72/tinybones-bauble-burglar?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/tinybones-bauble-burglar",
+      "tags": [
+        "value-engine",
+        "stax"
+      ],
+      "summary": "Every card an opponent discards — forced or otherwise — gets stashed under your control to cast on your own turn with any color of mana, and a repeatable ability can force more discards to keep the pile growing."
+    },
+    {
+      "name": "Shadrix Silverquill",
+      "manaCost": "{3}{W}{B}",
+      "typeLine": "Legendary Creature — Elder Dragon",
+      "colorIdentity": [
+        "B",
+        "W"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/2/1/214a695b-208e-4fd5-9ceb-23c882eadcf7.jpg?1783903745",
+      "priceUsd": "0.40",
+      "scryfallUrl": "https://scryfall.com/card/soc/330/shadrix-silverquill?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/shadrix-silverquill",
+      "tags": [
+        "group-slug",
+        "swarm"
+      ],
+      "summary": "Every combat, pick two different effects to spread across two different players — a token, a card plus 1 life loss, or a +1/+1 counter sweep — a flexible, politically-aware engine riding on a double-strike flying body."
+    },
+    {
+      "name": "Kona, Rescue Beastie",
+      "manaCost": "{3}{G}",
+      "typeLine": "Legendary Creature — Beast Survivor",
+      "colorIdentity": [
+        "G"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/6/f/6f035294-2787-4719-8520-227bf03e84e7.jpg?1783909453",
+      "priceUsd": "1.35",
+      "scryfallUrl": "https://scryfall.com/card/dsk/187/kona-rescue-beastie?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/kona-rescue-beastie",
+      "tags": [
+        "value-engine",
+        "combo"
+      ],
+      "summary": "As long as he's tapped going into your second main phase, you can slam any permanent from your hand onto the battlefield for free — attack with him, or tap him any other way, to cheat your biggest bomb into play."
+    },
+    {
+      "name": "Tinybones, the Pickpocket",
+      "manaCost": "{B}",
+      "typeLine": "Legendary Creature — Skeleton Rogue",
+      "colorIdentity": [
+        "B"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/3/d/3d3025a2-4a17-4137-ba0b-bd676c6f5f88.jpg?1783911826",
+      "priceUsd": "6.17",
+      "scryfallUrl": "https://scryfall.com/card/otj/109/tinybones-the-pickpocket?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/tinybones-the-pickpocket",
+      "tags": [
+        "value-engine",
+        "combat-damage"
+      ],
+      "summary": "Deathtouch keeps him safe, and every connection lets you cast any nonland permanent straight out of that opponent's graveyard — stealing their best discarded bomb or reanimation target for yourself."
+    },
+    {
+      "name": "The Lord of Pain",
+      "manaCost": "{3}{B}{R}",
+      "typeLine": "Legendary Creature — Human Assassin",
+      "colorIdentity": [
+        "B",
+        "R"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/4/9/494c244e-dcdc-4169-9743-8a61f58e8763.jpg?1783909663",
+      "priceUsd": "11.41",
+      "scryfallUrl": "https://scryfall.com/card/dsc/3/the-lord-of-pain?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/the-lord-of-pain",
+      "tags": [
+        "drain",
+        "group-slug"
+      ],
+      "summary": "Locks every opponent out of gaining life entirely, while the first spell any player casts each turn — including opponents' — can be redirected as damage to a different player of your choosing, turning the whole table's spellcasting into weaponized reach."
+    },
+    {
+      "name": "Kellogg, Dangerous Mind",
+      "manaCost": "{1}{B}{R}",
+      "typeLine": "Legendary Creature — Human Mercenary",
+      "colorIdentity": [
+        "B",
+        "R"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/f/2/f2b22b32-be24-48e3-aa81-9256190df02c.jpg?1783912387",
+      "priceUsd": "2.78",
+      "scryfallUrl": "https://scryfall.com/card/pip/106/kellogg-dangerous-mind?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/kellogg-dangerous-mind",
+      "tags": [
+        "value-engine"
+      ],
+      "summary": "Makes a Treasure on every attack, and once you've stockpiled five of them, you can permanently steal any creature for as long as he sticks around — an aggressive treasure engine that doubles as a one-card Mind Control."
+    },
+    {
+      "name": "Baird, Steward of Argive",
+      "manaCost": "{2}{W}{W}",
+      "typeLine": "Legendary Creature — Human Soldier",
+      "colorIdentity": [
+        "W"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/9/1/91bbe20b-0d39-46fc-a09a-fc8c676f1fe7.jpg?1783915726",
+      "priceUsd": "0.32",
+      "scryfallUrl": "https://scryfall.com/card/cmm/15/baird-steward-of-argive?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/baird-steward-of-argive",
+      "tags": [
+        "stax"
+      ],
+      "summary": "A quiet, passive tax on anyone who wants to attack you or your planeswalkers — in multiplayer, this alone makes you a much less appealing target than whoever didn't pay for one."
+    },
+    {
+      "name": "Deadpool, Trading Card",
+      "manaCost": "{2}{B}{R}",
+      "typeLine": "Legendary Creature — Mutant Mercenary Hero",
+      "colorIdentity": [
+        "B",
+        "R"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/3/a/3a14d6c5-cfd1-4860-834a-5a0dc9df0320.jpg?1783907438",
+      "priceUsd": "15.50",
+      "scryfallUrl": "https://scryfall.com/card/sld/1753/deadpool-trading-card?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/deadpool-trading-card",
+      "tags": [
+        "value-engine",
+        "combo"
+      ],
+      "summary": "Can swap his own rules text with any other creature's when he enters — borrowing a far better ability — at the cost of 3 life every upkeep, and can be sacrificed to let every other player draw a card as a political favor."
+    },
+    {
+      "name": "Longshot, Rebel Bowman",
+      "manaCost": "{3}{R}",
+      "typeLine": "Legendary Creature — Human Rebel Ally",
+      "colorIdentity": [
+        "R"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/b/3/b36efbe2-3798-43e5-8640-f003c77440a1.jpg?1783904820",
+      "priceUsd": "9.99",
+      "scryfallUrl": "https://scryfall.com/card/tle/120/longshot-rebel-bowman?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/longshot-rebel-bowman",
+      "tags": [
+        "group-slug",
+        "spellslinger"
+      ],
+      "summary": "Makes every noncreature spell you cast a mana cheaper and blasts each opponent for 2 when you do — a spellslinger deck's normal removal and card draw turns into steady, repeated reach."
+    },
+    {
+      "name": "Kogla and Yidaro",
+      "manaCost": "{2}{R}{R}{G}{G}",
+      "typeLine": "Legendary Creature — Ape Dinosaur Turtle",
+      "colorIdentity": [
+        "G",
+        "R"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/b/7/b760ebdf-bea6-4c43-a187-4a02ebf95ebf.jpg?1783916942",
+      "priceUsd": "1.58",
+      "scryfallUrl": "https://scryfall.com/card/mom/244/kogla-and-yidaro?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/kogla-and-yidaro",
+      "tags": [
+        "combat-damage",
+        "resilient-threat"
+      ],
+      "summary": "Enters ready to either smash through for immediate damage or fight down a problem creature, and can later be discarded to blow up an artifact or enchantment while shuffling himself back into your library and drawing a card — a flexible threat that's hard to lose for good."
+    },
+    {
+      "name": "The Jolly Balloon Man",
+      "manaCost": "{1}{R}{W}",
+      "typeLine": "Legendary Creature — Human Clown",
+      "colorIdentity": [
+        "R",
+        "W"
+      ],
+      "image": "https://cards.scryfall.io/normal/front/a/3/a3c4e2e0-1c0e-475d-a0f4-1be4216c2bad.jpg?1783909444",
+      "priceUsd": "0.60",
+      "scryfallUrl": "https://scryfall.com/card/dsk/219/the-jolly-balloon-man?utm_source=api",
+      "edhrecUrl": "https://edhrec.com/commanders/the-jolly-balloon-man",
+      "tags": [
+        "combo",
+        "swarm"
+      ],
+      "summary": "Repeatedly makes a temporary flying, hasty copy of any creature you control — turn your best ETB or attack trigger into an extra evasive attacker every single turn."
     }
   ]
 }
