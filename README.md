@@ -39,6 +39,39 @@ both aristocrats *and* big combat damage, for instance.
 
 ## Adding a commander (this is the living-document part)
 
+The hard rule: every tag and every sentence of summary gets written only
+*after* reading that card's real oracle text — never from memory. A
+handful of names added by guessing from memory turned out wrong or
+nonexistent early on; reading the real text first is what catches that
+before it ships.
+
+### Finding candidates: `scripts/fetch-candidates.js`
+
+Pulls real, commander-legal cards straight from Scryfall's search API,
+ranked by EDHREC popularity, already filtered against everything in
+`scripts/seed-commanders.json` — so every name it returns is guaranteed
+real and not yet in the catalog. It also returns full card data (oracle
+text, image, mana cost, price) in the same request, so there's no
+separate per-card lookup needed:
+
+```bash
+node scripts/fetch-candidates.js 30   # writes scripts/candidates-raw.json
+```
+
+Read the oracle text in that file, write each entry's `tags` and
+`summary` into `scripts/seed-commanders.json` by hand (same shape as
+below), then merge the already-fetched data straight in — no further
+Scryfall calls needed:
+
+```bash
+node scripts/merge-candidates.js      # appends to site/data/commanders.json
+```
+
+### Adding one specific commander by name
+
+If you already know which card you want (rather than pulling from the
+popularity list):
+
 1. Open `scripts/seed-commanders.json` and add an entry:
    ```json
    {
@@ -57,14 +90,23 @@ both aristocrats *and* big combat damage, for instance.
    npm install
    npm run build-data
    ```
+   (This re-fetches every commander in the file, one at a time, respecting
+   Scryfall's rate limit with backoff — fine for occasional single adds,
+   but prefer the candidate-list flow above for bigger batches since it
+   avoids re-fetching cards that haven't changed.)
 
 3. If the script prints an EDHREC 404-looking guess (rare — mostly happens
    for cards seldom played *as* the commander, like combo pieces), add an
    `"edhrecUrl"` override to that entry pointing at the right EDHREC page,
    then re-run `npm run build-data`.
 
-4. Check `site/data/commanders.json` changed, then commit and push — GitHub
-   Pages redeploys automatically.
+### Either way
+
+Run `node scripts/check-tags.js` afterward as a lint pass (flags tags with
+no oracle-text keyword support — a prompt to double-check, not proof of
+an error), verify `site/data/commanders.json` changed and the commander
+count and category coverage look right, then commit and push — GitHub
+Pages redeploys automatically.
 
 ## Tech
 

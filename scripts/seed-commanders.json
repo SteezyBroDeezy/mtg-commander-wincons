@@ -1469,5 +1469,205 @@
     "name": "Mangara of Corondor",
     "tags": ["value-engine"],
     "summary": "A one-shot, unconditional answer to literally any permanent — tap to exile himself along with whatever you're removing, trading his own body for taking out an opponent's best artifact, enchantment, creature, or planeswalker."
+  },
+  {
+    "name": "Syr Konrad, the Grim",
+    "tags": ["group-slug", "aristocrats"],
+    "summary": "Pings every opponent for 1 damage any time a creature dies anywhere, a creature card hits any graveyard from off the battlefield, or a creature card leaves your graveyard — an absurdly broad trigger that turns nearly any death or graveyard shuffle at the table into reach, with a built-in mill ability to help set it off."
+  },
+  {
+    "name": "Ragavan, Nimble Pilferer",
+    "tags": ["value-engine", "combat-damage"],
+    "summary": "One of the most efficient threats ever printed — every connection makes a Treasure and lets you steal and cast the top card of that player's library — dash lets him sneak in for value even through a crowded board."
+  },
+  {
+    "name": "Braids, Arisen Nightmare",
+    "tags": ["aristocrats", "stax"],
+    "summary": "Every end step, sacrifice one of your own permanents to force each opponent into an edict of their own — anyone who refuses loses 2 life and hands you a card instead, turning a single sacrifice into pressure on the whole table."
+  },
+  {
+    "name": "Azusa, Lost but Seeking",
+    "tags": ["value-engine"],
+    "summary": "Lets you play three lands a turn instead of one — a foundational ramp piece for any deck that wants to hit its big spells far ahead of schedule."
+  },
+  {
+    "name": "Loran of the Third Path",
+    "tags": ["value-engine"],
+    "summary": "Removes an artifact or enchantment the moment she enters, then offers a repeatable, if symmetric, card-draw engine any time you want it — useful utility and card flow in one small body."
+  },
+  {
+    "name": "Kutzil, Malamet Exemplar",
+    "tags": ["stax", "value-engine"],
+    "summary": "Locks opponents out of instant-speed interaction on your turn entirely, and draws you a card whenever a buffed creature of yours connects — safe, uninterrupted attacks that also refill your hand."
+  },
+  {
+    "name": "Selvala, Heart of the Wilds",
+    "tags": ["value-engine"],
+    "summary": "Draws a card whenever the biggest creature on the battlefield enters under anyone's control, and taps for a mountain of mana equal to your own biggest creature's power — one of the most explosive ramp pieces for a deck full of huge threats."
+  },
+  {
+    "name": "Lotho, Corrupt Shirriff",
+    "tags": ["value-engine"],
+    "summary": "Every time any player, including opponents, casts their second spell of the turn, you lose a single life and get a Treasure — in a multiplayer pod full of spellslingers, this quietly rains free mana down on you all game."
+  },
+  {
+    "name": "Six",
+    "tags": ["mill", "value-engine"],
+    "summary": "Mills himself for three on every attack, and any nonland permanent card sitting in your graveyard gains retrace — discard a land to recast it straight from the yard, turning your own mill into a recursion engine."
+  },
+  {
+    "name": "Mangara, the Diplomat",
+    "tags": ["value-engine"],
+    "summary": "Rewards you with a card any time an opponent sends two or more attackers your way, and again whenever an opponent casts their second spell in a turn — a defensive, political value engine that punishes aggression and spell-heavy turns aimed anywhere near you."
+  },
+  {
+    "name": "Elas il-Kor, Sadistic Pilgrim",
+    "tags": ["drain", "aristocrats"],
+    "summary": "Every creature you play gains you a life, and every one of your creatures that dies drains each opponent for 1 — a simple, steady aristocrats-and-lifegain engine that punishes the table just for your normal creatures living and dying."
+  },
+  {
+    "name": "Goreclaw, Terror of Qal Sisma",
+    "tags": ["combat-damage", "value-engine"],
+    "summary": "Makes your biggest creatures two mana cheaper to cast, then pumps and grants trample to your whole power-4-or-greater crowd on every attack — a big-creature deck's ramp and finisher rolled into one."
+  },
+  {
+    "name": "Avacyn, Angel of Hope",
+    "tags": ["resilient-threat"],
+    "summary": "Makes literally everything you control indestructible, herself included — the single most complete 'board wipes and removal just don't work on me' effect in the game."
+  },
+  {
+    "name": "Sheoldred, Whispering One",
+    "tags": ["stax", "combo"],
+    "summary": "Reanimates a creature from your graveyard every single upkeep while forcing every opponent to sacrifice one of their own at the same time — a one-card value-and-attrition engine that slowly grinds the whole table down while rebuilding your own board for free."
+  },
+  {
+    "name": "Sai, Master Thopterist",
+    "tags": ["swarm", "value-engine"],
+    "summary": "Every artifact spell you cast leaves behind a flying Thopter token, and sacrificing a pair of artifacts draws a card whenever you need it — an artifact-heavy deck builds an evasive army as a side effect of its normal plays."
+  },
+  {
+    "name": "Peregrin Took",
+    "tags": ["swarm", "value-engine"],
+    "summary": "Every token you'd make comes with a free bonus Food token tagging along, and cashing in three Foods draws a card — a token-heavy deck gets extra bodies and a built-in card-draw outlet for free."
+  },
+  {
+    "name": "Etali, Primal Conqueror",
+    "tags": ["value-engine", "combat-damage"],
+    "summary": "The moment he enters, every player at the table flips cards until they hit a nonland one, and you can cast any number of those for free — often a windfall of free spells including opponents' own cards — and once you've got the mana, he transforms into an indestructible attacker that poisons anyone he hits toward an alternate kill."
+  },
+  {
+    "name": "Ashaya, Soul of the Wild",
+    "tags": ["resilient-threat", "combat-damage"],
+    "summary": "Scales with your land count and turns every nontoken creature you control into a Forest as well — a quiet way to dodge creature-only removal and wraths, since a 'land' your opponents' spells don't target still swings for lethal."
+  },
+  {
+    "name": "Loot, Exuberant Explorer",
+    "tags": ["value-engine"],
+    "summary": "An extra land drop every turn feeds a big activated ability that digs six cards deep and cheats a creature onto the battlefield for free, scaled to how many lands you control — a landfall-ramp deck's payoff engine."
+  },
+  {
+    "name": "Elesh Norn, Grand Cenobite",
+    "tags": ["combat-damage", "stax"],
+    "summary": "A massive anthem for your side and a quiet one-sided board wipe for theirs — any opposing creature with 2 toughness or less just dies outright, while your whole team gets dramatically bigger at the same time."
+  },
+  {
+    "name": "Delney, Streetwise Lookout",
+    "tags": ["swarm", "value-engine"],
+    "summary": "Makes your small creatures (power 2 or less) unblockable by anything bigger, and doubles any triggered ability those same small creatures have — a token-and-small-creature swarm suddenly gets through every turn while its ETB and attack triggers fire twice."
+  },
+  {
+    "name": "Kodama of the West Tree",
+    "tags": ["voltron", "value-engine"],
+    "summary": "Any creature with a counter, aura, or equipment on it gains trample, and connecting with one tutors a basic land straight onto the battlefield — a voltron or counters-heavy deck ramps itself just by attacking."
+  },
+  {
+    "name": "Padeem, Consul of Innovation",
+    "tags": ["resilient-threat", "value-engine"],
+    "summary": "Makes every artifact you control immune to targeted removal, and draws you a card every upkeep as long as you control the single biggest artifact on the battlefield — protection and card advantage in one for an artifact-heavy deck."
+  },
+  {
+    "name": "Boromir, Warden of the Tower",
+    "tags": ["stax", "resilient-threat"],
+    "summary": "Automatically counters any spell an opponent casts for free, and can sacrifice himself to make your whole team indestructible for a turn while tempting you with the Ring — a one-card answer to free-spell combo decks that doubles as a board-wipe insurance policy."
+  },
+  {
+    "name": "Rishkar, Peema Renegade",
+    "tags": ["value-engine", "combo"],
+    "summary": "Hands out +1/+1 counters to up to two creatures when he enters, and any creature carrying a counter becomes a green mana source — a counters-matters deck turns its whole board into a mana engine."
+  },
+  {
+    "name": "Solphim, Mayhem Dominus",
+    "tags": ["group-slug", "resilient-threat"],
+    "summary": "Doubles every point of noncombat damage you deal to opponents or their permanents — turning a deck full of burn spells and pingers into double the reach — and can discard a couple cards to make herself permanently indestructible."
+  },
+  {
+    "name": "Bristly Bill, Spine Sower",
+    "tags": ["value-engine", "combat-damage"],
+    "summary": "Every land you play hands out a +1/+1 counter, and a single big activation doubles every counter on your entire board at once — a landfall ramp deck's payoff turns a handful of counters into an overwhelming army or a single enormous threat."
+  },
+  {
+    "name": "Tataru Taru",
+    "tags": ["value-engine"],
+    "summary": "Lets both you and an opponent draw a card when she enters, and generates a Treasure the first time any opponent draws outside their own turn each turn — synergizes directly with group-draw effects like wheels or symmetric draw engines."
+  },
+  {
+    "name": "Krenko, Tin Street Kingpin",
+    "tags": ["swarm"],
+    "summary": "Every attack grows him by a counter and spits out that many Goblin tokens — an exponentially snowballing goblin army that can go from a handful of tokens to a lethal horde in just a couple of combats."
+  },
+  {
+    "name": "Old Gnawbone",
+    "tags": ["value-engine", "swarm"],
+    "summary": "Every creature that connects in combat — yours, any of them — spins off that many Treasure tokens, turning a wide attacking board into an avalanche of free mana."
+  },
+  {
+    "name": "Moraug, Fury of Akoum",
+    "tags": ["combo", "combat-damage"],
+    "summary": "Every extra land drop in your main phase grants another full combat phase with your whole team untapped — a landfall ramp deck can turn a handful of fetch lands into three or four separate combats in a single turn."
+  },
+  {
+    "name": "Ojer Taq, Deepest Foundation",
+    "tags": ["swarm", "resilient-threat"],
+    "summary": "Triples every token you'd create, and if he ever dies, he comes back as a land instead — safe from removal and board wipes alike — that can flip back into the full creature once you attack with enough creatures again."
+  },
+  {
+    "name": "Jaheira, Friend of the Forest",
+    "tags": ["swarm", "value-engine"],
+    "summary": "Turns every token you control into a green mana source — a go-wide token deck suddenly has as much ramp as it has bodies on the battlefield."
+  },
+  {
+    "name": "Heliod, Sun-Crowned",
+    "tags": ["resilient-threat", "combo"],
+    "summary": "Indestructible and usually not even a creature, so he mostly dodges removal — any lifegain you generate anywhere in the deck becomes a +1/+1 counter on a creature or enchantment, and he's the classic engine behind several infinite-combo lifegain loops."
+  },
+  {
+    "name": "Arasta of the Endless Web",
+    "tags": ["swarm"],
+    "summary": "Every instant or sorcery any opponent casts leaves you with a free reach Spider token — in a multiplayer pod full of spell-slinging opponents, you end up with a wall of blockers without lifting a finger."
+  },
+  {
+    "name": "Vivi Ornitier",
+    "tags": ["group-slug", "spellslinger"],
+    "summary": "Every noncreature spell you cast grows him a counter and pings every opponent for 1, and once a turn he can convert his own power straight into mana — a spellslinger deck's damage output and ramp both scale with the same growing wizard."
+  },
+  {
+    "name": "Elesh Norn, Mother of Machines",
+    "tags": ["value-engine", "stax"],
+    "summary": "Doubles every enter-the-battlefield trigger on your side while completely silencing opponents' ETB triggers — your value engines fire twice as hard while theirs don't fire at all."
+  },
+  {
+    "name": "Lathliss, Dragon Queen",
+    "tags": ["swarm", "combat-damage"],
+    "summary": "Every other nontoken Dragon you cast brings a free 5/5 flying Dragon token along with it — a Dragon tribal deck doubles its army just by playing its normal bombs, then pumps the whole flight for the kill."
+  },
+  {
+    "name": "Karlach, Fury of Avernus",
+    "tags": ["combo", "combat-damage"],
+    "summary": "Her first attack each turn untaps your whole team, grants first strike, and adds a second combat phase — an aggressive deck gets to swing twice with a safer, buffed attack both times."
+  },
+  {
+    "name": "Chatterfang, Squirrel General",
+    "tags": ["swarm", "aristocrats"],
+    "summary": "Any token you'd make comes with that many bonus Squirrel tokens tagging along, and you can sacrifice a pile of Squirrels at once to shrink any creature down to nothing — a go-wide token deck gets both a snowballing army and a built-in removal spell."
   }
 ]
