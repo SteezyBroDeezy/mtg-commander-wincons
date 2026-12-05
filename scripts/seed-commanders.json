@@ -2619,5 +2619,205 @@
     "name": "The Jolly Balloon Man",
     "tags": ["combo", "swarm"],
     "summary": "Repeatedly makes a temporary flying, hasty copy of any creature you control — turn your best ETB or attack trigger into an extra evasive attacker every single turn."
+  },
+  {
+    "name": "Imoti, Celebrant of Bounty",
+    "tags": ["combo"],
+    "summary": "Cascades herself, and makes every spell she helps you cast with mana value 6 or greater cascade too — a top-heavy deck turns its biggest spells into two free spells at once."
+  },
+  {
+    "name": "Aclazotz, Deepest Betrayal",
+    "tags": ["value-engine", "resilient-threat"],
+    "summary": "Every attack forces a discard or hands you a card instead, and if an opponent discards a land this way you get a flying Bat token — and if he ever dies, he comes back as a land, safe from creature removal, flipping back once someone's hand is nearly empty."
+  },
+  {
+    "name": "The Unagi of Kyoshi Island",
+    "tags": ["value-engine", "resilient-threat"],
+    "summary": "A steep ward keeps him safe, and any time an opponent draws their second card in a turn, you draw two — a deck that punishes or just tolerates wheel effects comes out way ahead on cards."
+  },
+  {
+    "name": "Linvala, Keeper of Silence",
+    "tags": ["stax"],
+    "summary": "A simple, total lock on every activated ability of every creature your opponents control — mana dorks, utility creatures, combat tricks on a stick, all of it goes dead the moment she's on the battlefield."
+  },
+  {
+    "name": "Skithiryx, the Blight Dragon",
+    "tags": ["combo"],
+    "summary": "Flying infect means every unblocked hit puts poison counters straight on a player — ten of those and they lose outright — and cheap activated abilities keep him hasty and hard to permanently kill."
+  },
+  {
+    "name": "Mari, the Killing Quill",
+    "tags": ["aristocrats", "value-engine"],
+    "summary": "Every opposing creature that dies gets marked with a hit counter in exile, and your Rogues, Assassins, and Mercenaries gain deathtouch plus the ability to cash in those marked cards for a card and two Treasures whenever they connect."
+  },
+  {
+    "name": "Danny Pink",
+    "tags": ["value-engine", "combat-damage"],
+    "summary": "Mentor hands out counters to smaller attackers, and any creature of yours getting its first counter of the turn draws you a card — a counters-matters deck's combat step quietly refills your hand."
+  },
+  {
+    "name": "Dwynen, Gilt-Leaf Daen",
+    "tags": ["swarm"],
+    "summary": "A steady anthem for every other Elf you control, and every attack gains you a life for each Elf swinging — an Elf-tribal go-wide plan gets bigger and sustains itself at the same time."
+  },
+  {
+    "name": "Rakdos, Lord of Riots",
+    "tags": ["combat-damage"],
+    "summary": "Can't even be cast until an opponent has lost life that turn, but once unlocked, every point of life your opponents have lost that turn discounts your creature spells — a deck with any incidental damage or drain can cheat huge threats into play for next to nothing."
+  },
+  {
+    "name": "Mirri, Weatherlight Duelist",
+    "tags": ["combat-damage", "resilient-threat"],
+    "summary": "Attacking with her locks each opponent down to a single blocker that combat, letting your real threats through almost unopposed, while keeping her tapped also limits how many creatures can attack you back."
+  },
+  {
+    "name": "Questing Beast",
+    "tags": ["combat-damage"],
+    "summary": "Deathtouch and haste on an immediately-threatening body that small creatures can't even chump block, with damage that can't be prevented — and every hit also blasts a planeswalker of that opponent's for the same amount."
+  },
+  {
+    "name": "Pashalik Mons",
+    "tags": ["aristocrats", "swarm"],
+    "summary": "Every Goblin that dies — his own included — pings any target for 1, and he can sacrifice a Goblin to make two more in its place: a goblin-tribal sacrifice engine that keeps both the army and the damage flowing."
+  },
+  {
+    "name": "Venat, Heart of Hydaelyn",
+    "tags": ["value-engine", "resilient-threat"],
+    "summary": "Draws a card the first time you cast a legendary spell each turn, and a big one-time ability can exile a problem permanent while transforming her into an indestructible protector that hands out a counter and temporary indestructible to another creature every combat — extra value if that creature's legendary too."
+  },
+  {
+    "name": "Gandalf the White",
+    "tags": ["value-engine", "combo"],
+    "summary": "Lets you cast legendary and artifact spells at instant speed, and doubles any trigger that fires off a legendary or artifact entering or leaving the battlefield — a legendary- or artifact-matters deck gets both flexibility and double the payoff."
+  },
+  {
+    "name": "Anzrag, the Quake-Mole",
+    "tags": ["combo"],
+    "summary": "Getting blocked untaps his entire team and grants an extra combat phase — and a big activated ability can force an opponent to block him, turning their own defense into the trigger for a second, bigger attack."
+  },
+  {
+    "name": "Skysovereign, Consul Flagship",
+    "tags": ["combat-damage", "value-engine"],
+    "summary": "A flying Vehicle that blasts a creature or planeswalker for 3 every time it enters or attacks — cheap to crew and effectively a removal spell that keeps triggering every combat."
+  },
+  {
+    "name": "Freyalise, Llanowar's Fury",
+    "tags": ["swarm", "value-engine"],
+    "summary": "Makes a mana-producing Elf token every turn, offers artifact and enchantment removal on demand, and her ultimate refills your hand with a card for every green creature you control — ramp, removal, and a huge payoff on one planeswalker."
+  },
+  {
+    "name": "Thalisse, Reverent Medium",
+    "tags": ["swarm"],
+    "summary": "Every end step, makes a flying Spirit token for each token you already created that turn — any other token-generating card in the deck effectively doubles its output every single turn."
+  },
+  {
+    "name": "Rionya, Fire Dancer",
+    "tags": ["combo", "spellslinger"],
+    "summary": "Every combat, makes temporary hasty copies of any creature you control, scaled to how many instants and sorceries you've cast that turn — a spellslinger deck's normal spell-flinging turn can suddenly produce an army."
+  },
+  {
+    "name": "Geist of Saint Thalia",
+    "tags": ["spellslinger", "value-engine"],
+    "summary": "A simple, efficient flier that makes every noncreature spell you cast a mana cheaper — a straightforward discount engine for any spells-matter or control shell."
+  },
+  {
+    "name": "Ultima, Origin of Oblivion",
+    "tags": ["stax", "value-engine"],
+    "summary": "Every attack permanently strips a land of its type and abilities down to a bare colorless source, denying opponents their fixing one land at a time — and doubles every colorless mana you tap for yourself."
+  },
+  {
+    "name": "Queen Marchesa",
+    "tags": ["value-engine", "swarm"],
+    "summary": "Makes you the Monarch the instant she enters (a steady extra card every turn as long as you hold it), and if anyone ever steals the crown back, she punishes them by making you a deathtouch, hasty Assassin token every upkeep until you take it back."
+  },
+  {
+    "name": "Baylen, the Haymaker",
+    "tags": ["swarm", "voltron"],
+    "summary": "A flexible token-powered toolbox — tap a couple tokens for mana, three for a card, or four to grow himself with trample — a go-wide token deck converts its board directly into whatever resource it needs that turn."
+  },
+  {
+    "name": "Fynn, the Fangbearer",
+    "tags": ["combo"],
+    "summary": "Turns every deathtouch creature you control into a poison-counter machine — any one of them connecting puts two poison counters on that player, and ten of those ends the game outright."
+  },
+  {
+    "name": "Camellia, the Seedmiser",
+    "tags": ["swarm", "aristocrats"],
+    "summary": "Sacrificing Food makes you a menacing Squirrel token, and a repeatable forage ability can pump your whole Squirrel army with counters — a food-and-squirrel shell turns its resources into an ever-growing, hard-to-block horde."
+  },
+  {
+    "name": "Toph, Hardheaded Teacher",
+    "tags": ["spellslinger"],
+    "summary": "Brings back an instant or sorcery from your graveyard by discarding a card when she enters, and every spell you cast afterward turns a land into a hasty creature — a spells-matter deck quietly builds an army of animated lands."
+  },
+  {
+    "name": "Kefka, Court Mage",
+    "tags": ["value-engine"],
+    "summary": "Forces a round of discards every time he enters or attacks, turning the variety of what's tossed into cards for you, and once you've got the mana to transform him, every point of life an opponent loses on your turn draws you that many cards."
+  },
+  {
+    "name": "Caesar, Legion's Emperor",
+    "tags": ["aristocrats", "swarm"],
+    "summary": "Every attack, sacrifice a creature to pick two of three rewards — a pair of hasty attacking tokens, a card for a life, or direct damage scaled to your token count — an aristocrats engine that keeps rebuilding its own board while chipping away at an opponent."
+  },
+  {
+    "name": "Witch-king of Angmar",
+    "tags": ["stax", "resilient-threat"],
+    "summary": "Anyone who successfully attacks you loses one of the attacking creatures to a forced sacrifice and tempts you with the Ring — a brutal deterrent against being attacked, backed up by a discard-powered indestructible shield."
+  },
+  {
+    "name": "Iron Spider, Stark Upgrade",
+    "tags": ["value-engine"],
+    "summary": "Grows every artifact creature and Vehicle you control with a counter on tap, and can cash a couple of those counters back in for a card — an artifact-tribal deck's anthem and card draw on the same body."
+  },
+  {
+    "name": "Ygra, Eater of All",
+    "tags": ["aristocrats", "voltron"],
+    "summary": "Turns every creature on the battlefield — yours and your opponents' — into a sacrificeable Food worth 3 life, growing by two counters herself every time one of those Foods dies: a deck that can force sacrifices or just trade creatures turns the whole table's board into her fuel."
+  },
+  {
+    "name": "Thrakkus the Butcher",
+    "tags": ["swarm", "combat-damage"],
+    "summary": "Every attack doubles the power of your whole Dragon collection at once — a Dragon tribal deck's wide board of already-big fliers turns into an overwhelming, game-ending swing."
+  },
+  {
+    "name": "Smaug the Magnificent",
+    "tags": ["value-engine", "group-slug"],
+    "summary": "Makes a Treasure every upkeep and blasts any target for damage equal to how many Treasures you control on every attack — a steadily growing stockpile of ramp doubles as his own reach."
+  },
+  {
+    "name": "Rakdos, Patron of Chaos",
+    "tags": ["stax", "value-engine"],
+    "summary": "Every end step, each opponent either sacrifices two real permanents of their choice or hands you two cards instead — a one-sided choice that's brutal either way it goes."
+  },
+  {
+    "name": "Krang, Utrom Warlord",
+    "tags": ["combat-damage", "resilient-threat"],
+    "summary": "A fully-loaded keyword soup on his own, and he hands flying, trample, indestructible, and haste to every other artifact creature you control — an artifact-tribal army becomes essentially unkillable and unstoppable in combat all at once."
+  },
+  {
+    "name": "Zhulodok, Void Gorger",
+    "tags": ["combo"],
+    "summary": "Any big colorless spell you cast from hand with mana value 7 or more cascades twice — a colorless or Eldrazi ramp deck's top-end bombs chain into two free spells apiece."
+  },
+  {
+    "name": "Emet-Selch of the Third Seat",
+    "tags": ["value-engine", "spellslinger"],
+    "summary": "Makes casting from your graveyard two mana cheaper, and any time an opponent loses life — from anything in the deck — lets you recast an instant or sorcery straight from your graveyard once that turn: any drain or burn effect doubles as a spell-recursion trigger."
+  },
+  {
+    "name": "Zurgo Stormrender",
+    "tags": ["swarm", "drain"],
+    "summary": "Every attack creates a temporary attacking Warrior token, and however that token eventually leaves the battlefield pays off — draw a card if it dies attacking, or drain an opponent for 1 any other way — a steady value-or-drain engine built into his own combat trigger."
+  },
+  {
+    "name": "Jodah, the Unifier",
+    "tags": ["value-engine", "combo"],
+    "summary": "Every legendary creature you control, including himself, gets bigger the more legendaries you have, and casting a legendary spell from hand cascades into an even cheaper legendary card for free — a legendary-tribal deck's whole curve snowballs into itself."
+  },
+  {
+    "name": "Greensleeves, Maro-Sorcerer",
+    "tags": ["value-engine", "swarm"],
+    "summary": "Scales directly with your land count and makes a free 3/3 Badger every time you play an extra land — a ramp-heavy deck's land count turns into both an enormous attacker and a growing army on the side."
   }
 ]
