@@ -3219,5 +3219,205 @@
     "name": "Vorel of the Hull Clade",
     "tags": ["voltron", "value-engine"],
     "summary": "A repeatable, flexible counter-doubler for any artifact, creature, or land — +1/+1 counters, loyalty, charge counters, anything that stacks up just doubles on command."
+  },
+  {
+    "name": "Éowyn, Fearless Knight",
+    "tags": ["combat-damage", "resilient-threat"],
+    "summary": "Exiles any opponent's bigger creature the instant she enters, and briefly grants every legendary creature you control protection from that creature's colors — an immediate answer to the scariest thing on the board plus a shield for your own bombs."
+  },
+  {
+    "name": "Kellan, the Fae-Blooded",
+    "tags": ["voltron"],
+    "summary": "Tutors any aura or equipment to hand via his adventure side, then wearing it pumps your whole team — not just himself — while he swings for double strike damage on his own."
+  },
+  {
+    "name": "Jin-Gitaxias",
+    "tags": ["value-engine"],
+    "summary": "Draws a card off every big noncreature spell you cast, and once your hand's stacked enough, transforms into a Saga that refills your hand further, bounces every non-Phyrexian creature on the battlefield, and finally lets you cast your entire hand for free."
+  },
+  {
+    "name": "Gisa, the Hellraiser",
+    "tags": ["swarm", "aristocrats"],
+    "summary": "Any 'crime' — targeting an opponent, their stuff, or their graveyard — makes you two menacing Zombie tokens once a turn, while every Skeleton and Zombie you already control gets bigger and harder to block."
+  },
+  {
+    "name": "Goro-Goro, Disciple of Ryusei",
+    "tags": ["combat-damage", "voltron"],
+    "summary": "Grants your whole team haste on demand, and as long as one of your attacking creatures is wearing an aura, equipment, or counters, you can conjure a free 5/5 flying Dragon — a voltron-adjacent payoff for an aggressive, modified-creature deck."
+  },
+  {
+    "name": "Alisaie Leveilleur",
+    "tags": ["spellslinger", "value-engine"],
+    "summary": "Makes your second spell each turn two mana cheaper — a steady discount for a spellslinger deck that wants to chain its removal and card draw together every turn."
+  },
+  {
+    "name": "Hope of Ghirapur",
+    "tags": ["stax"],
+    "summary": "Connect with her in combat, then sacrifice her to lock that player out of casting any noncreature spells until your next turn — a one-shot tempo denial tool that buys you a full turn cycle of safety."
+  },
+  {
+    "name": "Sigarda, Font of Blessings",
+    "tags": ["resilient-threat", "value-engine"],
+    "summary": "Makes every other permanent you control hexproof, completely safe from targeted removal, while letting you cast Angels and Humans straight off the top of your library — protection and card advantage on the same body."
+  },
+  {
+    "name": "Prince Imrahil the Fair",
+    "tags": ["swarm", "value-engine"],
+    "summary": "Your second card draw each turn makes a 1/1 Human Soldier token — any extra-draw effect in the deck quietly builds an army on the side."
+  },
+  {
+    "name": "Yuna, Grand Summoner",
+    "tags": ["voltron", "value-engine"],
+    "summary": "Ramps mana while loading your next creature with bonus counters, and whenever any of your counter-laden permanents dies, those counters transfer straight onto another creature instead of being wasted."
+  },
+  {
+    "name": "Radagast of Rhosgobel",
+    "tags": ["value-engine", "combo"],
+    "summary": "Your first creature spell each turn is both two mana cheaper and castable at instant speed — ambush an attacker, hold up a flash threat, and still save on cost every single turn."
+  },
+  {
+    "name": "Satoru, the Infiltrator",
+    "tags": ["value-engine", "combo"],
+    "summary": "Any time he, or any other nontoken creature, enters without actually being cast or paid for — tokens, reanimation, cheat-in effects — you draw a card, rewarding exactly the kind of deck built around sneaking creatures into play."
+  },
+  {
+    "name": "Spider-Punk",
+    "tags": ["resilient-threat", "combat-damage"],
+    "summary": "Nothing you cast can be countered and no damage you deal can be prevented — a spider-tribal deck's whole plan, counters and combat alike, becomes impossible for opponents to simply answer away."
+  },
+  {
+    "name": "Aang, Swift Savior",
+    "tags": ["resilient-threat", "combat-damage"],
+    "summary": "Flashes in to temporarily remove a creature or counter a spell by exiling it (recastable for just two mana later), then can transform into a bigger attacker whose attacks hand out +1/+1 counters to your whole tapped team."
+  },
+  {
+    "name": "Killian, Ink Duelist",
+    "tags": ["combat-damage", "value-engine"],
+    "summary": "Evasive and self-sustaining with menace and lifelink, and makes every spell that targets a creature — buffs, removal, auras, all of it — two mana cheaper across the whole deck."
+  },
+  {
+    "name": "Vorinclex",
+    "tags": ["value-engine", "combo"],
+    "summary": "Fetches two Forests to hand when he enters, then once you've got the mana, transforms into a Saga that mills and reanimates creatures, hands out seven +1/+1 counters across your board, and finally lets your whole team fight down opposing creatures."
+  },
+  {
+    "name": "Yedora, Grave Gardener",
+    "tags": ["resilient-threat", "value-engine"],
+    "summary": "Any other nontoken creature that dies can come back as a face-down Forest instead of staying in the graveyard — safe from graveyard hate and quietly fixing your mana, ready to be turned back into a real creature later with the right effects."
+  },
+  {
+    "name": "Obyra, Dreaming Duelist",
+    "tags": ["drain", "swarm"],
+    "summary": "Flash and flying make her flexible on her own, and every other Faerie that enters drains each opponent for 1 — a faerie-tribal token deck turns its normal board development into a steady life-loss clock."
+  },
+  {
+    "name": "High Perfect Morcant",
+    "tags": ["swarm", "stax"],
+    "summary": "Every Elf you cast forces each opponent to put a -1/-1 counter on one of their own creatures, and tapping three Elves proliferates those counters even further — an elf-tribal deck's normal curve doubles as a slow, spreading removal engine."
+  },
+  {
+    "name": "Bumi, Unleashed",
+    "tags": ["combat-damage", "combo"],
+    "summary": "Enters with four of your lands turned into growing creatures, and every connection untaps all your lands and grants an extra combat phase where only land-creatures can attack — a land-matters deck's mana base becomes a second wave of attackers every turn."
+  },
+  {
+    "name": "Maester Seymour",
+    "tags": ["voltron", "combat-damage"],
+    "summary": "Hands out +1/+1 counters equal to his own power to another creature every combat, and a big activation converts your whole team's stockpiled counters directly onto himself as a monstrous finisher."
+  },
+  {
+    "name": "Squall, SeeD Mercenary",
+    "tags": ["combat-damage", "combo"],
+    "summary": "Attack alone with any creature and it gains double strike, and every connection he personally lands reanimates a cheap permanent from your graveyard — a classic lone-attacker voltron shell with recursion built in."
+  },
+  {
+    "name": "Fain, the Broker",
+    "tags": ["aristocrats", "voltron"],
+    "summary": "A flexible toolbox: sacrifice a creature to grow another, cash in a counter for a Treasure, or sacrifice an artifact for a flying token — and pay to untap himself and do it all again the same turn."
+  },
+  {
+    "name": "Ojer Pakpatiq, Deepest Epoch",
+    "tags": ["spellslinger", "resilient-threat"],
+    "summary": "Every instant you cast from hand effectively gets cast twice via rebound, and if he ever dies, he comes back as a land instead, safe from creature removal, slowly ticking down time counters until he flips back into the real threat."
+  },
+  {
+    "name": "Esior, Wardwing Familiar",
+    "tags": ["resilient-threat", "voltron"],
+    "summary": "A dedicated commander bodyguard — any spell an opponent casts targeting one of your commanders costs them three extra mana, making your actual win condition that much harder to answer."
+  },
+  {
+    "name": "Heliod, God of the Sun",
+    "tags": ["resilient-threat", "swarm"],
+    "summary": "Indestructible and usually not even a creature, so he mostly dodges removal — grants your whole team vigilance and can pump out 2/1 Cleric tokens on demand, letting you attack and still hold back blockers."
+  },
+  {
+    "name": "Shadowheart, Dark Justiciar",
+    "tags": ["aristocrats"],
+    "summary": "A direct, repeatable sac outlet that converts any creature straight into cards equal to its power — the bigger what you're willing to lose, the more you draw."
+  },
+  {
+    "name": "Ertai Resurrected",
+    "tags": ["value-engine", "stax"],
+    "summary": "Flashes in to either counter a spell or ability, or destroy a creature or planeswalker — the target's controller draws a card either way, making this a politically-aware answer rather than a pure blowout."
+  },
+  {
+    "name": "Dihada, Binder of Wills",
+    "tags": ["value-engine", "combo"],
+    "summary": "Protects a legendary creature or digs up legendary cards most turns (with Treasures for whatever's left behind), and her ultimate just takes control of every single nonland permanent at the table, untapped and hasty, for one explosive turn."
+  },
+  {
+    "name": "Alela, Cunning Conqueror",
+    "tags": ["swarm", "group-slug"],
+    "summary": "Casting your first spell during any opponent's turn makes you a flying Faerie token, and any of your Faeries connecting goads one of that player's creatures — a flash-heavy deck builds an evasive army on everyone else's turns too."
+  },
+  {
+    "name": "Treebeard, Gracious Host",
+    "tags": ["value-engine", "swarm"],
+    "summary": "Enters with a couple of Foods in tow, and any life you gain afterward converts directly into +1/+1 counters on a Halfling or Treefolk of your choice — a lifegain-heavy deck quietly grows a real threat on the side."
+  },
+  {
+    "name": "Omnath, Locus of the Roil",
+    "tags": ["swarm", "group-slug"],
+    "summary": "Deals damage equal to your Elemental count the moment he enters, and every extra land drop grows one of your Elementals — hit eight or more lands and you start drawing a card every time, too."
+  },
+  {
+    "name": "Nylea, God of the Hunt",
+    "tags": ["resilient-threat", "combat-damage"],
+    "summary": "Indestructible and usually not even a creature, so she mostly dodges removal — grants your whole team trample and offers a repeatable combat pump whenever you need to push extra damage through."
+  },
+  {
+    "name": "Rona, Herald of Invasion",
+    "tags": ["value-engine", "combat-damage"],
+    "summary": "Untaps whenever you cast a legendary spell, letting her loot repeatedly, and once transformed, anyone who deals damage to her gets a random card exiled from their hand — which you often get to keep or cast for free."
+  },
+  {
+    "name": "Heliod, the Radiant Dawn",
+    "tags": ["value-engine"],
+    "summary": "Brings back any non-God enchantment from your graveyard to hand when he enters, and once transformed, lets you cast everything at flash speed while every card your opponents have drawn that turn makes your own spells cheaper."
+  },
+  {
+    "name": "Thryx, the Sudden Storm",
+    "tags": ["value-engine", "combo"],
+    "summary": "Flashes in to make your biggest spells, mana value 5 or more, both cheaper and completely uncounterable — a top-heavy deck's bombs resolve safely no matter how much interaction the table holds up."
+  },
+  {
+    "name": "Fire Lord Azula",
+    "tags": ["spellslinger", "combat-damage"],
+    "summary": "Attacking floods you with extra red mana, and any spell you cast while she's attacking gets copied for free — turn an aggressive attack step into a double-spell turn."
+  },
+  {
+    "name": "Tidus, Yuna's Guardian",
+    "tags": ["voltron", "value-engine"],
+    "summary": "Shuffles counters between your creatures before combat to set up the right attacker, and any counter-laden creature connecting afterward draws you a card and proliferates everything on the board — a counters-matters deck's combat step becomes its engine."
+  },
+  {
+    "name": "Rikku, Resourceful Guardian",
+    "tags": ["voltron"],
+    "summary": "Any creature of yours that gets a counter becomes unblockable for the turn, and a repeatable ability lets you steal a counter right off an opponent's creature and onto your own — growth, evasion, and a little theft all from the same counters theme."
+  },
+  {
+    "name": "Garna, Bloodfist of Keld",
+    "tags": ["aristocrats", "group-slug"],
+    "summary": "Any other creature of yours that dies pays off one of two ways — draw a card if it died attacking, or ping every opponent for 1 if it didn't — an aristocrats deck gets rewarded no matter how its creatures end up leaving the battlefield."
   }
 ]
