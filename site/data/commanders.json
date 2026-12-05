@@ -200,7 +200,8 @@
       "scryfallUrl": "https://scryfall.com/card/bng/152/phenax-god-of-deception?utm_source=api",
       "edhrecUrl": "https://edhrec.com/commanders/phenax-god-of-deception",
       "tags": [
-        "mill"
+        "mill",
+        "resilient-threat"
       ],
       "summary": "Indestructible, and usually not even a creature himself — grants every creature you control a tap ability to mill an opponent equal to that creature's toughness, turning a board that never needs to attack into a mill engine."
     },
@@ -273,7 +274,8 @@
       "scryfallUrl": "https://scryfall.com/card/cmm/359/teysa-karlov?utm_source=api",
       "edhrecUrl": "https://edhrec.com/commanders/teysa-karlov",
       "tags": [
-        "aristocrats"
+        "aristocrats",
+        "swarm"
       ],
       "summary": "Doubles every ability that triggers off one of your creatures dying, and gives all your creature tokens vigilance and lifelink — the signature payoff for a sacrifice deck built around death triggers."
     },
@@ -506,7 +508,8 @@
       "scryfallUrl": "https://scryfall.com/card/c20/9/kalamax-the-stormsire?utm_source=api",
       "edhrecUrl": "https://edhrec.com/commanders/kalamax-the-stormsire",
       "tags": [
-        "spellslinger"
+        "spellslinger",
+        "combat-damage"
       ],
       "summary": "Copies the first instant spell you cast each turn as long as he's tapped, and grows a counter every time he copies one — a snowballing instant-based spell-copy engine (sorceries don't trigger him)."
     },
@@ -1493,7 +1496,8 @@
       "scryfallUrl": "https://scryfall.com/card/mkc/202/chulane-teller-of-tales?utm_source=api",
       "edhrecUrl": "https://edhrec.com/commanders/chulane-teller-of-tales",
       "tags": [
-        "value-engine"
+        "value-engine",
+        "combo"
       ],
       "summary": "Every creature you cast draws a card and can drop an extra land, and he can bounce your own creatures to replay their enter-the-battlefield triggers on demand — a Bant value engine that rarely runs out of gas."
     },
@@ -7599,7 +7603,8 @@
       "scryfallUrl": "https://scryfall.com/card/afr/138/delina-wild-mage?utm_source=api",
       "edhrecUrl": "https://edhrec.com/commanders/delina-wild-mage",
       "tags": [
-        "combo"
+        "combo",
+        "swarm"
       ],
       "summary": "Every attack rolls a d20 on one of your creatures — on a lower roll you get a temporary attacking copy that fades after combat, but roll high enough and you get a permanent copy with a chance to roll again, snowballing a lucky combat into an army."
     },
