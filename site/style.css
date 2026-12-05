@@ -79,6 +79,37 @@ main {
 }
 .filter-row:last-of-type { margin-bottom: 0; }
 
+.color-filter-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.4rem;
+}
+
+.color-filter-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.mode-toggle {
+  border: 1px solid var(--panel-border);
+  background: var(--chip-bg);
+  color: var(--text-dim);
+  padding: 0.3rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.mode-toggle[aria-pressed="true"] {
+  background: var(--accent);
+  color: #0b0614;
+  border-color: transparent;
+}
+
 .chip {
   border: 1px solid var(--panel-border);
   background: var(--chip-bg);

@@ -10,6 +10,7 @@ const els = {
   searchBox: document.getElementById('searchBox'),
   categoryFilters: document.getElementById('categoryFilters'),
   colorFilters: document.getElementById('colorFilters'),
+  colorModeBtn: document.getElementById('colorModeBtn'),
   clearFiltersBtn: document.getElementById('clearFiltersBtn'),
   resultCount: document.getElementById('resultCount'),
   legend: document.getElementById('legend'),
@@ -25,6 +26,11 @@ const state = {
   search: '',
   activeCategories: new Set(),
   activeColors: new Set(),
+  // 'any' — commander's identity overlaps the selected colors at all
+  // (e.g. selecting W finds every white commander, mono or multicolor).
+  // 'exact' — commander's identity is precisely the selected colors, no
+  // more, no less (e.g. selecting W+U finds only Azorius commanders).
+  colorMode: 'any',
 }
 
 function renderCategoryChips() {
@@ -96,8 +102,14 @@ function matchesFilters(commander) {
     if (!hasTag) return false
   }
   if (state.activeColors.size > 0) {
-    const hasColor = commander.colorIdentity.some((c) => state.activeColors.has(c))
-    if (!hasColor) return false
+    if (state.colorMode === 'exact') {
+      const identity = commander.colorIdentity
+      if (identity.length !== state.activeColors.size) return false
+      if (!identity.every((c) => state.activeColors.has(c))) return false
+    } else {
+      const hasColor = commander.colorIdentity.some((c) => state.activeColors.has(c))
+      if (!hasColor) return false
+    }
   }
   return true
 }
@@ -214,13 +226,30 @@ els.searchBox.addEventListener('input', (e) => {
   render()
 })
 
+els.colorModeBtn.addEventListener('click', () => {
+  state.colorMode = state.colorMode === 'any' ? 'exact' : 'any'
+  updateColorModeBtn()
+  render()
+})
+
+function updateColorModeBtn() {
+  const isExact = state.colorMode === 'exact'
+  els.colorModeBtn.textContent = isExact ? 'Match: Exactly selected' : 'Match: Any selected'
+  els.colorModeBtn.setAttribute('aria-pressed', String(isExact))
+  els.colorModeBtn.title = isExact
+    ? 'Showing only commanders whose color identity is precisely the colors selected'
+    : 'Showing commanders that include any of the selected colors'
+}
+
 els.clearFiltersBtn.addEventListener('click', () => {
   state.search = ''
   state.activeCategories.clear()
   state.activeColors.clear()
+  state.colorMode = 'any'
   els.searchBox.value = ''
   els.categoryFilters.querySelectorAll('.chip').forEach((c) => c.setAttribute('aria-pressed', 'false'))
   els.colorFilters.querySelectorAll('.chip').forEach((c) => c.setAttribute('aria-pressed', 'false'))
+  updateColorModeBtn()
   render()
 })
 
