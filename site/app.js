@@ -107,11 +107,32 @@ function commanderCard(commander) {
   card.className = 'commander-card'
 
   if (commander.image) {
+    const imageWrap = document.createElement('div')
+    imageWrap.className = 'image-wrap'
+
     const img = document.createElement('img')
     img.src = commander.image
     img.alt = commander.name
     img.loading = 'lazy'
-    card.appendChild(img)
+    imageWrap.appendChild(img)
+
+    if (commander.backImage) {
+      let showingBack = false
+      const flipBtn = document.createElement('button')
+      flipBtn.type = 'button'
+      flipBtn.className = 'flip-btn'
+      flipBtn.title = `Flip to see ${commander.backName}`
+      flipBtn.setAttribute('aria-label', `Flip card to see ${commander.backName}`)
+      flipBtn.textContent = '⟳'
+      flipBtn.addEventListener('click', () => {
+        showingBack = !showingBack
+        img.src = showingBack ? commander.backImage : commander.image
+        img.alt = showingBack ? commander.backName : commander.name
+      })
+      imageWrap.appendChild(flipBtn)
+    }
+
+    card.appendChild(imageWrap)
   }
 
   const body = document.createElement('div')

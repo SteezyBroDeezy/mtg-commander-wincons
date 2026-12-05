@@ -55,17 +55,24 @@ async function main() {
     if (url) await sleep(150)
   }
 
-  const slim = found.map((card) => ({
-    name: frontFaceName(card),
-    type_line: card.type_line,
-    color_identity: card.color_identity,
-    mana_cost: card.mana_cost || (card.card_faces ? card.card_faces[0].mana_cost : ''),
-    oracle_text: card.oracle_text || (card.card_faces || []).map((f) => `[${f.name}] ${f.oracle_text}`).join(' // '),
-    image: card.image_uris?.normal || card.card_faces?.[0]?.image_uris?.normal || null,
-    scryfall_uri: card.scryfall_uri,
-    price_usd: card.prices?.usd ?? card.prices?.usd_foil ?? null,
-    edhrec_rank: card.edhrec_rank ?? null,
-  }))
+  const slim = found.map((card) => {
+    const back = card.card_faces?.[1]?.image_uris ? card.card_faces[1] : null
+    return {
+      name: frontFaceName(card),
+      type_line: card.type_line,
+      color_identity: card.color_identity,
+      mana_cost: card.mana_cost || (card.card_faces ? card.card_faces[0].mana_cost : ''),
+      oracle_text: card.oracle_text || (card.card_faces || []).map((f) => `[${f.name}] ${f.oracle_text}`).join(' // '),
+      image: card.image_uris?.normal || card.card_faces?.[0]?.image_uris?.normal || null,
+      back_image: back?.image_uris?.normal ?? null,
+      back_name: back?.name ?? null,
+      back_mana_cost: back?.mana_cost ?? null,
+      back_type_line: back?.type_line ?? null,
+      scryfall_uri: card.scryfall_uri,
+      price_usd: card.prices?.usd ?? card.prices?.usd_foil ?? null,
+      edhrec_rank: card.edhrec_rank ?? null,
+    }
+  })
 
   fs.writeFileSync(OUT_PATH, JSON.stringify(slim, null, 2))
   console.log(`\nWrote ${slim.length} candidates to scripts/candidates-raw.json`)

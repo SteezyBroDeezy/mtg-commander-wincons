@@ -150,6 +150,10 @@ main {
   flex-direction: column;
 }
 
+.commander-card .image-wrap {
+  position: relative;
+}
+
 .commander-card img {
   width: 100%;
   display: block;
@@ -157,6 +161,23 @@ main {
   object-fit: cover;
   background: #000;
 }
+
+.flip-btn {
+  position: absolute;
+  bottom: 0.5rem;
+  right: 0.5rem;
+  width: 2.1rem;
+  height: 2.1rem;
+  border-radius: 50%;
+  border: 1px solid var(--panel-border);
+  background: rgba(10, 6, 20, 0.75);
+  color: var(--text);
+  font-size: 1.1rem;
+  line-height: 1;
+  cursor: pointer;
+  backdrop-filter: blur(2px);
+}
+.flip-btn:active { transform: scale(0.92); }
 
 .commander-card .body {
   padding: 0.9rem;

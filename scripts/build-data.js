@@ -82,6 +82,19 @@ function frontFaceName(card) {
   return card.card_faces ? card.card_faces[0].name : card.name
 }
 
+// Back-face data for the flip toggle — null for single-faced cards.
+function backFaceData(card) {
+  if (!card.card_faces || card.card_faces.length < 2) return null
+  const back = card.card_faces[1]
+  if (!back.image_uris) return null
+  return {
+    backName: back.name,
+    backImage: back.image_uris.normal,
+    backManaCost: back.mana_cost || '',
+    backTypeLine: back.type_line,
+  }
+}
+
 async function main() {
   const seed = JSON.parse(fs.readFileSync(SEED_PATH, 'utf8'))
   const categories = JSON.parse(fs.readFileSync(CATEGORIES_PATH, 'utf8'))
@@ -100,6 +113,7 @@ async function main() {
     console.log('ok')
 
     const displayName = frontFaceName(card)
+    const back = backFaceData(card)
 
     commanders.push({
       name: displayName,
@@ -107,6 +121,10 @@ async function main() {
       typeLine: card.type_line,
       colorIdentity: card.color_identity,
       image: cardImage(card),
+      backImage: back?.backImage ?? null,
+      backName: back?.backName,
+      backManaCost: back?.backManaCost,
+      backTypeLine: back?.backTypeLine,
       priceUsd: card.prices?.usd ?? card.prices?.usd_foil ?? null,
       scryfallUrl: card.scryfall_uri,
       // A few commanders (mostly ones rarely played as the actual
